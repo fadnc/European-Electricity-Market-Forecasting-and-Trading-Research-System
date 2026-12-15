@@ -1,0 +1,16 @@
+policy,fn_cost,fp,fn,loss
+always,1,8184,0,8184
+always,2,8184,0,8184
+always,4,8184,0,8184
+never,1,0,576,576
+never,2,0,576,1152
+never,4,0,576,2304
+frequency,1,0,576,576
+frequency,2,0,576,1152
+frequency,4,0,576,2304
+classifier,1,290,295,585
+classifier,2,290,295,880
+classifier,4,290,295,1470
+oracle_alert,1,0,0,0
+oracle_alert,2,0,0,0
+oracle_alert,4,0,0,0

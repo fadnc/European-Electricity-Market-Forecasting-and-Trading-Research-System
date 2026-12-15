@@ -1,0 +1,3637 @@
+[
+  {
+    "name": "ec_schema",
+    "request": {
+      "url": "https://api.energy-charts.info/openapi.json",
+      "params": null,
+      "body": null
+    },
+    "bytes": 83840,
+    "sha256": "523d3ec0fd82a7f148a94c02ffc08e8251c231d74e74b6019978af1e64b610d4",
+    "retrieved": "2026-12-14T19:38:47.254853+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "era5_2019-01-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2019-01-01",
+        "end_date": "2019-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1106035,
+    "sha256": "71ed5260059e4a35bd3d8b9fb855ec606a2d6ab8350daba9db3fdd80e1207e9a",
+    "retrieved": "2026-12-14T19:43:51.581357+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2019-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3564317,
+      "sha256": "92b0042f8ba5d2d66e5f58de7625a837fc36bb3aa5340b497e0973db6455d037"
+    }
+  },
+  {
+    "name": "era5_2019-07-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2019-07-01",
+        "end_date": "2019-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1128291,
+    "sha256": "70b4bf59f7e2b54840e41a0f992233a23a338b9f018d92363b95cc132f053e84",
+    "retrieved": "2026-12-14T19:43:53.046480+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2019-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3638745,
+      "sha256": "a905e2748291a6868c8e7a5b35d9d594bf2f628cba20e7fba576425c840e26a5"
+    }
+  },
+  {
+    "name": "era5_2020-01-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2020-01-01",
+        "end_date": "2020-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1111573,
+    "sha256": "03546092f5388a71dab197b55c7d98d69e2d97b9bd786506cb1cb57bac2ad472",
+    "retrieved": "2026-12-14T19:43:54.273461+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2020-01-01.parquet",
+      "rows": 131040,
+      "bytes": 3581423,
+      "sha256": "60769930871ef88c098766108a7ec756f50d1c4e7a1108143cf3aedd28d36114"
+    }
+  },
+  {
+    "name": "era5_2020-07-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2020-07-01",
+        "end_date": "2020-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1127589,
+    "sha256": "6269d79d110020784080ca3956acdcaf561e7971dc92f8c5765d60bd5658c6c1",
+    "retrieved": "2026-12-14T19:43:55.411614+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2020-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3638499,
+      "sha256": "0f6b6f55f095448d942ae8e2a552c8b63613bac1bd16e8c25af1f3dcf935883a"
+    }
+  },
+  {
+    "name": "era5_2021-01-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2021-01-01",
+        "end_date": "2021-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1104226,
+    "sha256": "177afb3ab346f1d6d1510bbddf57a79278a3c027a854a2c466b3264e12be2eca",
+    "retrieved": "2026-12-14T19:43:56.607953+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2021-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3560995,
+      "sha256": "163520ba2c99a30be2993f0c54846f46955341a02239939ceea6b8c5d9b0beda"
+    }
+  },
+  {
+    "name": "era5_2021-07-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2021-07-01",
+        "end_date": "2021-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1127747,
+    "sha256": "d40f54ff2bcbe7292f452a05b1744847413f6fcf55411dca908c7dae53b5f67c",
+    "retrieved": "2026-12-14T19:43:57.781714+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2021-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3638387,
+      "sha256": "4e2bb96e48c6f671cb9c42f54ec1faf28837e64d75685a300ea22bb40e80094d"
+    }
+  },
+  {
+    "name": "era5_2022-01-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2022-01-01",
+        "end_date": "2022-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1106198,
+    "sha256": "fd6e28b80f1863c0b9489e51e48d0a47dd498c3c0404c414450cc7b22debea74",
+    "retrieved": "2026-12-14T19:43:59.019697+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2022-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3568431,
+      "sha256": "1c383ff3e3f17fa02784b9affe6bc5315d1bb80f43dc75dca4f4e9d1517804f0"
+    }
+  },
+  {
+    "name": "era5_2022-07-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2022-07-01",
+        "end_date": "2022-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1129129,
+    "sha256": "61f3b2a0a7cebbe6e2cb2b9237409623894c63eac3559cdcd2b1532382299eea",
+    "retrieved": "2026-12-14T19:44:01.932087+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2022-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3640817,
+      "sha256": "a33b9e12e820fa3ec6e5b89721646874e9d7a0aefd47986328477abb17fe0024"
+    }
+  },
+  {
+    "name": "era5_2023-01-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2023-01-01",
+        "end_date": "2023-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1102832,
+    "sha256": "85d1162f9216707cc8762a5e95c8dad4b0642479c7c4ede2ae54d3209b412bb6",
+    "retrieved": "2026-12-14T19:44:02.981421+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2023-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3564532,
+      "sha256": "548d9531000c9b515dba9ed896854737bbb5bc12e87bfb0ccf603b49e77a47f7"
+    }
+  },
+  {
+    "name": "era5_2023-07-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2023-07-01",
+        "end_date": "2023-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1131381,
+    "sha256": "a2143acd9f9a4bb706e558c5856dc6144c89b6f91129c6a12ae4e99c97e30d98",
+    "retrieved": "2026-12-14T19:44:04.065196+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2023-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3617901,
+      "sha256": "28f2241c0b6247fe61dc511d407200609bfb780f3f86a5b3d933562da97b06fe"
+    }
+  },
+  {
+    "name": "era5_2024-01-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-01-01",
+        "end_date": "2024-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1113759,
+    "sha256": "e8071a73b76a3aa51bc8aaa47564a82a5b3bec8fd6b521d290f8e32c80e2408f",
+    "retrieved": "2026-12-14T19:44:05.117553+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2024-01-01.parquet",
+      "rows": 131040,
+      "bytes": 3580407,
+      "sha256": "bcef08511428f5e07ea61cb7581cff30b8b1a5381be6f6e7b5a58b036e003a59"
+    }
+  },
+  {
+    "name": "era5_2024-07-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-07-01",
+        "end_date": "2024-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1127014,
+    "sha256": "39e3d808ff358985b1adce567ab95f9b1370586646811caa35c3065d8fe71f9f",
+    "retrieved": "2026-12-14T19:44:27.566189+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2024-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3643159,
+      "sha256": "4c95a301c273287267a2680da46f724c34d4ef1683d379561bfb8d27e29a3b5f"
+    }
+  },
+  {
+    "name": "era5_2025-01-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2025-01-01",
+        "end_date": "2025-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1104604,
+    "sha256": "a5a9de0fd675adaa3035da5ed158e24af7e51d328dad2a532095a72bdbfc0e40",
+    "retrieved": "2026-12-14T19:44:46.366293+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2025-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3561419,
+      "sha256": "35efc5735d1ea01558dca9202dfa566128237931195132a0887bd97070c20172"
+    }
+  },
+  {
+    "name": "era5_2025-07-01",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2025-07-01",
+        "end_date": "2025-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 1128348,
+    "sha256": "4b0f2d6930c6e49034e9c5bc1c10c3421d982f2815668ab6a3f73d9c87012b65",
+    "retrieved": "2026-12-14T19:45:11.043596+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/era5_2025-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3640921,
+      "sha256": "59701f9a0639274a0c112d119c26599daa57ceed0defb8190d59356a0dd80737"
+    }
+  },
+  {
+    "name": "flow_2019-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/cbpf",
+      "params": {
+        "country": "de",
+        "start": "2019-01-01",
+        "end": "2019-12-31"
+      },
+      "body": null
+    },
+    "bytes": 2700534,
+    "sha256": "1da4cab393d5b1f5997ff09382ebabd50cd687daec23b7c618b4c9e3e2aa4d3f",
+    "retrieved": "2026-12-14T19:43:19.968335+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/flow_2019-01-01.parquet",
+      "rows": 350400,
+      "bytes": 9846236,
+      "sha256": "89cebfa8d2a34e68b6cfdce804d164866530c995fbd797d0e8e545bd6a838a85"
+    }
+  },
+  {
+    "name": "flow_2020-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/cbpf",
+      "params": {
+        "country": "de",
+        "start": "2020-01-01",
+        "end": "2020-12-31"
+      },
+      "body": null
+    },
+    "bytes": 3021052,
+    "sha256": "8b284bf13b6e03191fd468096f0ade3551c7670fdb8be590ced0be9d1dd5af12",
+    "retrieved": "2026-12-14T19:43:26.562484+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/flow_2020-01-01.parquet",
+      "rows": 421632,
+      "bytes": 11879001,
+      "sha256": "e08f0a1457f4059fdeaf158a27bcc6e2c4d1e7caa033067d8a13d1281a370a9a"
+    }
+  },
+  {
+    "name": "flow_2021-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/cbpf",
+      "params": {
+        "country": "de",
+        "start": "2021-01-01",
+        "end": "2021-12-31"
+      },
+      "body": null
+    },
+    "bytes": 3104990,
+    "sha256": "b257d8f0e260212d90d9d50e83c6e5513e5996653399df5340a685b4fec89ae7",
+    "retrieved": "2026-12-14T19:43:35.485936+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/flow_2021-01-01.parquet",
+      "rows": 420480,
+      "bytes": 11948889,
+      "sha256": "33c23493b67c8c0034355142306b5c6239012d90491b878ee55cbe06ee181dad"
+    }
+  },
+  {
+    "name": "flow_2022-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/cbpf",
+      "params": {
+        "country": "de",
+        "start": "2022-01-01",
+        "end": "2022-12-31"
+      },
+      "body": null
+    },
+    "bytes": 3114441,
+    "sha256": "c446c3889a9b6a8cb44985e8d9a166e4bdcce009619decd71720088f803945c3",
+    "retrieved": "2026-12-14T19:44:20.094305+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/flow_2022-01-01.parquet",
+      "rows": 420480,
+      "bytes": 11952387,
+      "sha256": "9ee8f29715ebe8598b40e0b757712c7808c6e8e61490858e496f2487ea64a7a6"
+    }
+  },
+  {
+    "name": "flow_2023-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/cbpf",
+      "params": {
+        "country": "de",
+        "start": "2023-01-01",
+        "end": "2023-12-31"
+      },
+      "body": null
+    },
+    "bytes": 3058992,
+    "sha256": "0a12c1b4b2004633ac150ee5567745b78f351a1b7cd69550a557285a3d43c670",
+    "retrieved": "2026-12-14T19:44:47.619977+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/flow_2023-01-01.parquet",
+      "rows": 420480,
+      "bytes": 11983854,
+      "sha256": "bc7466eabd1696424609b2c063e9faf83784217748f2cafea5c32af8501e0e0b"
+    }
+  },
+  {
+    "name": "flow_2024-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/cbpf",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      },
+      "body": null
+    },
+    "bytes": 3042243,
+    "sha256": "99c3eb1d647b5cb47b4351833e30985586b9ccb5cf71e4e4a38c142b63bd9c45",
+    "retrieved": "2026-12-14T19:45:09.847010+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/flow_2024-01-01.parquet",
+      "rows": 421632,
+      "bytes": 12003762,
+      "sha256": "54ccd6b9c5fb3494eeec8c77226ab628eb8c5f0760b4fe9a3b8f5530e391a5a3"
+    }
+  },
+  {
+    "name": "flow_2025-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/cbpf",
+      "params": {
+        "country": "de",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "body": null
+    },
+    "bytes": 3054030,
+    "sha256": "c9d5b71ab6f9089a63950e5609b7fa00adf1e71fc45f99506279bb018c4d0ec4",
+    "retrieved": "2026-12-14T19:45:45.083468+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/flow_2025-01-01.parquet",
+      "rows": 420480,
+      "bytes": 11987548,
+      "sha256": "f90611147b13c95348a4f1c8478186ee0841e0e16b13be81127717cbaeefc5b7"
+    }
+  },
+  {
+    "name": "load_2019-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2019-01-01",
+        "end": "2019-12-31",
+        "production_type": "load",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 665870,
+    "sha256": "2eb54d5b5c15ec3111956dff109e855d620a4209a3138bda6714ce54d1ec23cc",
+    "retrieved": "2026-12-14T19:40:49.045536+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/load_2019-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1128851,
+      "sha256": "f787e87b31f0674f76cf70acf54789d0e844616517e271b630c9def11931b357"
+    }
+  },
+  {
+    "name": "load_2020-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2020-01-01",
+        "end": "2020-12-31",
+        "production_type": "load",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 667694,
+    "sha256": "6a551e44cde0b52e9eefa8cfa8a8e19dc7ef6d29e5862883454a0e7b2cb2b498",
+    "retrieved": "2026-12-14T19:41:04.363123+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/load_2020-01-01.parquet",
+      "rows": 35136,
+      "bytes": 1139748,
+      "sha256": "d72832d4331445be477d614a45f58b83074888fd98923ec43a7eb80ad6379492"
+    }
+  },
+  {
+    "name": "load_2021-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2021-01-01",
+        "end": "2021-12-31",
+        "production_type": "load",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 665870,
+    "sha256": "d9a57b8eb480e6fe6741a4b3e56d64adce867fd5acd8414e7f21823c7ab27a77",
+    "retrieved": "2026-12-14T19:41:13.905427+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/load_2021-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1132600,
+      "sha256": "bc9065de733134d8b78579795a094a3a0252bda6d1695117466d300f032683d0"
+    }
+  },
+  {
+    "name": "load_2022-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "production_type": "load",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 665870,
+    "sha256": "f6e17f0ff98215f5a6a29c01fa3753087b9097f17b8c0f121dd5f13181b1dce2",
+    "retrieved": "2026-12-14T19:41:22.805701+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/load_2022-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1128153,
+      "sha256": "040fe9ea656db825a2558eb19d048d3dab55df7409a037186181c4d3a17956e3"
+    }
+  },
+  {
+    "name": "load_2023-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2023-01-01",
+        "end": "2023-12-31",
+        "production_type": "load",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 665870,
+    "sha256": "db79356bdd16ddc66faf587e64895a6d0d38efae8b13d525dd5252381c63dfae",
+    "retrieved": "2026-12-14T19:41:28.885389+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/load_2023-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1129990,
+      "sha256": "ff062f61829210f06c1456b5211f5cf2cad9f5c347bf7f1be7329e4be1cb8b5f"
+    }
+  },
+  {
+    "name": "load_2024-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "production_type": "load",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 667694,
+    "sha256": "8552f81587a0ca8dedb5697b7160a8d8f26f185ea755dfaffcfcd3ac4484d388",
+    "retrieved": "2026-12-14T19:41:30.328514+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/load_2024-01-01.parquet",
+      "rows": 35136,
+      "bytes": 1130412,
+      "sha256": "ce75a8ffe7563b09f2f72b8abdf7794a90b52869feaa407cb2ba41b33eb9a873"
+    }
+  },
+  {
+    "name": "load_2025-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "production_type": "load",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 665870,
+    "sha256": "8ab533f3939c434122f13e59c5a83a1519caf721e0d613450d5e4a6bf8147ab9",
+    "retrieved": "2026-12-14T19:41:31.824689+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/load_2025-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1126739,
+      "sha256": "f6f4e66ea70291b7f32c8a3bbedcb8fde09642cb03811190f0ae8ad315cb4ec0"
+    }
+  },
+  {
+    "name": "power_2019-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power",
+      "params": {
+        "country": "de",
+        "start": "2019-01-01",
+        "end": "2019-12-31"
+      },
+      "body": null
+    },
+    "bytes": 5449874,
+    "sha256": "dfdf01be5d143618659ac8f67aa000d65360829cce9f3cbfc09b5c42547b802f",
+    "retrieved": "2026-12-14T19:41:00.483912+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/power_2019-01-01.parquet",
+      "rows": 140160,
+      "bytes": 4339707,
+      "sha256": "2393ee209ecb128695233455e60a0aadc55bc61c3fb3d15acc006ddb883a5fda"
+    }
+  },
+  {
+    "name": "power_2020-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power",
+      "params": {
+        "country": "de",
+        "start": "2020-01-01",
+        "end": "2020-12-31"
+      },
+      "body": null
+    },
+    "bytes": 5289169,
+    "sha256": "4d7f788edd38826605df2b615e70152775085f4c4055d36837f8f7cde71ebc4f",
+    "retrieved": "2026-12-14T19:41:16.481600+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/power_2020-01-01.parquet",
+      "rows": 140544,
+      "bytes": 4388111,
+      "sha256": "fe1e97a3a7192ced1f19dc11d19617537f682abb56cec1012d6ed9d08dda835c"
+    }
+  },
+  {
+    "name": "power_2021-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power",
+      "params": {
+        "country": "de",
+        "start": "2021-01-01",
+        "end": "2021-12-31"
+      },
+      "body": null
+    },
+    "bytes": 5250156,
+    "sha256": "1431cc3d72465df3b38b264fb555b26e52b05d4ef10f8cc9a2109a22482ec96e",
+    "retrieved": "2026-12-14T19:43:03.360524+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/power_2021-01-01.parquet",
+      "rows": 140160,
+      "bytes": 4355499,
+      "sha256": "bcbb9cd15ffb6e6cfb47c8d5295d80b49c1d6adbcba3b0b5ef2a38d9fb06250e"
+    }
+  },
+  {
+    "name": "power_2022-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power",
+      "params": {
+        "country": "de",
+        "start": "2022-01-01",
+        "end": "2022-12-31"
+      },
+      "body": null
+    },
+    "bytes": 5257249,
+    "sha256": "06b97fcfd37e9685f7b26bf015b60d09eab17d00c72ced9135bbb6a40e2d6917",
+    "retrieved": "2026-12-14T19:43:12.761595+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/power_2022-01-01.parquet",
+      "rows": 140160,
+      "bytes": 4348170,
+      "sha256": "7b156363d368fa2aee5814d98484eb087883be16c62e80716366fddf117097e0"
+    }
+  },
+  {
+    "name": "power_2023-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power",
+      "params": {
+        "country": "de",
+        "start": "2023-01-01",
+        "end": "2023-12-31"
+      },
+      "body": null
+    },
+    "bytes": 5386443,
+    "sha256": "fe14ed1c23934caa088bc6a66f362cca50925d6ceea1c47c13ae59bf1b83e550",
+    "retrieved": "2026-12-14T19:43:29.274643+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/power_2023-01-01.parquet",
+      "rows": 140160,
+      "bytes": 4365790,
+      "sha256": "29c978b60dd90dc633526eae95a0e3ce2212762b1be2ccda223d4bd94884305d"
+    }
+  },
+  {
+    "name": "power_2024-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      },
+      "body": null
+    },
+    "bytes": 5191544,
+    "sha256": "718c7166a63a2297db9c1c2cc482f7bca5242caf3ba24bec767b353904248cd3",
+    "retrieved": "2026-12-14T19:43:51.800261+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/power_2024-01-01.parquet",
+      "rows": 140544,
+      "bytes": 4372928,
+      "sha256": "4b131fd9f1ac9f55783eaaf60bab1badd3b481480efe3e4d05a8496e9a174ea0"
+    }
+  },
+  {
+    "name": "power_2025-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power",
+      "params": {
+        "country": "de",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "body": null
+    },
+    "bytes": 5162800,
+    "sha256": "3ceb764491cf66b66d1454d1fce9279253f11a2dd3275e07dc8d4181d323274c",
+    "retrieved": "2026-12-14T19:43:59.006589+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/power_2025-01-01.parquet",
+      "rows": 140160,
+      "bytes": 4354312,
+      "sha256": "574fee0f4f32a5a721ccf2cf240bf0d99931d855fb698bb768497cf67deea191"
+    }
+  },
+  {
+    "name": "previous_2021-01-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2021-01-01",
+        "end_date": "2021-06-30",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1143377,
+    "sha256": "76682e70590c2a2828d0d69d169a12ed2041ce80ce85a96c6663edf6429a61ea",
+    "retrieved": "2026-12-14T19:46:31.115327+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2021-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3387362,
+      "sha256": "34d82b68cd735a50f98c0ac0b38c18cb1df830e1b9964050bbb06b7afbffd7d0"
+    }
+  },
+  {
+    "name": "previous_2021-07-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2021-07-01",
+        "end_date": "2021-12-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1160870,
+    "sha256": "637c110d823dcbee0d964c133270ee375e681bcfbcad7e4a8a02ab4066913004",
+    "retrieved": "2026-12-14T19:46:31.918972+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2021-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3480347,
+      "sha256": "2662bce368fb148ea7d35eb06f7284f9f1617c19c796b4d7a13a49a5cb809f24"
+    }
+  },
+  {
+    "name": "previous_2022-01-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2022-01-01",
+        "end_date": "2022-06-30",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1134968,
+    "sha256": "56533c2d3bbb61f6890dc2f4e4a9ab53e44e479f2328e2fb67f18550e806768c",
+    "retrieved": "2026-12-14T19:46:35.494952+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2022-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3400557,
+      "sha256": "27b8c2d9816c81fb684638400aea60bc12b52d7d2b3a8093b5523e7c174d0d19"
+    }
+  },
+  {
+    "name": "previous_2022-07-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2022-07-01",
+        "end_date": "2022-12-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1162279,
+    "sha256": "5b08d5643f3cb9cc970e70fbc561bce95985dc6d31a97b6a78953c0287ef559c",
+    "retrieved": "2026-12-14T19:46:36.787419+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2022-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3481536,
+      "sha256": "9adffdf7cb1c40045208962a1b8c6e34c21b63e9176d0255b9cc2e0df3c344c3"
+    }
+  },
+  {
+    "name": "previous_2023-01-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2023-01-01",
+        "end_date": "2023-06-30",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1134636,
+    "sha256": "e9568c101e1dc02ab74a840c6fc2a13c1f71f08d1d40a2b344d2c5f86abdf123",
+    "retrieved": "2026-12-14T19:46:37.630604+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2023-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3401854,
+      "sha256": "27de8d55c2a518fb8e6848ec7a8741cb8a75b2eb36590a49c7c995af35db2759"
+    }
+  },
+  {
+    "name": "previous_2023-07-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2023-07-01",
+        "end_date": "2023-12-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1161501,
+    "sha256": "65a947e0209253183385d688e103599331f0371acadbdd7aa740ec40ddd07c33",
+    "retrieved": "2026-12-14T19:46:38.813974+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2023-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3453829,
+      "sha256": "f4c9ffe7c49c28d907254bb164bd1ff752cbe4b20ae1342a924e5dd6ab74584d"
+    }
+  },
+  {
+    "name": "previous_2024-01-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-01-01",
+        "end_date": "2024-06-30",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1122427,
+    "sha256": "4e717678f76cb20da12d37daac9190445f080c00948424980c9e1a59f6df0290",
+    "retrieved": "2026-12-14T19:43:24.035327+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2024-01-01.parquet",
+      "rows": 131040,
+      "bytes": 3558387,
+      "sha256": "ad93b36a791a60837326c063a548f7315a7f26be49cf4dad2e7c4e7f1b4a8877"
+    }
+  },
+  {
+    "name": "previous_2024-02-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-02-01",
+        "end_date": "2024-02-29",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 180304,
+    "sha256": "06d504bc0c369061bfbe2803d10db60b4783c3157515ee108036ab2f1342c644",
+    "retrieved": "2026-12-14T19:42:38.546742+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "previous_2024-07-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-07-01",
+        "end_date": "2024-12-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1129954,
+    "sha256": "fdf9952b8ce27c5c01240e11c5704b679be262220ec010989de0e02ee4cfc714",
+    "retrieved": "2026-12-14T19:43:25.266567+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2024-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3649302,
+      "sha256": "5c30c83d1e51467f6727dc869ca7e98300ba1953fbadfacd58b4be6c4fc83ff2"
+    }
+  },
+  {
+    "name": "previous_2025-01-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2025-01-01",
+        "end_date": "2025-06-30",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1105747,
+    "sha256": "cb3112c059d3900928479e3914d1250bf124b31a2e3412e12b04adf5393fb123",
+    "retrieved": "2026-12-14T19:43:26.488164+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2025-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3568569,
+      "sha256": "18cf546b71b0e4eeddcafce4d9e043145b6a86d15a78fdd26f2d47e1d513bd14"
+    }
+  },
+  {
+    "name": "previous_2025-07-01",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2025-07-01",
+        "end_date": "2025-12-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 1130810,
+    "sha256": "c02394a454a40b3d1eaf2fb8de1800fcb55f060463c8f0c729c46f928c03942e",
+    "retrieved": "2026-12-14T19:43:32.894658+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/previous_2025-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3649145,
+      "sha256": "f5376fa8dec1473bfe852bc054182d52d2c3e37b625651c4bb5e2fdece92a754"
+    }
+  },
+  {
+    "name": "price_2019-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/price",
+      "params": {
+        "bzn": "DE-LU",
+        "start": "2019-01-01",
+        "end": "2019-12-31"
+      },
+      "body": null
+    },
+    "bytes": 147671,
+    "sha256": "e20e3a8079b25e942040d7e387696fcfda4a0fcd05d523fcae58b8fcb5bd8f6f",
+    "retrieved": "2026-12-14T19:40:44.865960+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/price_2019-01-01.parquet",
+      "rows": 8760,
+      "bytes": 264896,
+      "sha256": "5c90839955ee6c0c4bc72c40ed22702cef16d7fa812470c5e4dd6d1fbf5cdaa0"
+    }
+  },
+  {
+    "name": "price_2020-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/price",
+      "params": {
+        "bzn": "DE-LU",
+        "start": "2020-01-01",
+        "end": "2020-12-31"
+      },
+      "body": null
+    },
+    "bytes": 147642,
+    "sha256": "7c04edadff402e1963b73c1a17e181b929be4714ad2747024c500a4580aa58ef",
+    "retrieved": "2026-12-14T19:40:47.539033+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/price_2020-01-01.parquet",
+      "rows": 8784,
+      "bytes": 271240,
+      "sha256": "38ded38c5299ba27572379163842419a3ff365ddc40debd20cb1d6331103fcc6"
+    }
+  },
+  {
+    "name": "price_2021-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/price",
+      "params": {
+        "bzn": "DE-LU",
+        "start": "2021-01-01",
+        "end": "2021-12-31"
+      },
+      "body": null
+    },
+    "bytes": 150122,
+    "sha256": "0c787301f45f146874a25eba5e6755522cce6e239777ebc68f9bf39e2dca9800",
+    "retrieved": "2026-12-14T19:40:48.564500+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/price_2021-01-01.parquet",
+      "rows": 8760,
+      "bytes": 273957,
+      "sha256": "11b15cf7c38af2b2535fbf7a9161c9d5389521d0770ed663d20927b2d62a82ad"
+    }
+  },
+  {
+    "name": "price_2022-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/price",
+      "params": {
+        "bzn": "DE-LU",
+        "start": "2022-01-01",
+        "end": "2022-12-31"
+      },
+      "body": null
+    },
+    "bytes": 154853,
+    "sha256": "98a75a415e1e885bc815568bfaf441e74121072fd3ef423f8c14e7b994252a25",
+    "retrieved": "2026-12-14T19:40:49.805996+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/price_2022-01-01.parquet",
+      "rows": 8760,
+      "bytes": 278129,
+      "sha256": "89a942d3f583b818f696596204fa071c7715362061288f699ea987988afd8087"
+    }
+  },
+  {
+    "name": "price_2023-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/price",
+      "params": {
+        "bzn": "DE-LU",
+        "start": "2023-01-01",
+        "end": "2023-12-31"
+      },
+      "body": null
+    },
+    "bytes": 151456,
+    "sha256": "3f8b1d9620a02a83ed86a1d37f5b8dccc2999f3b4a88f4d67b2e5d876201840b",
+    "retrieved": "2026-12-14T19:41:20.251029+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/price_2023-01-01.parquet",
+      "rows": 8760,
+      "bytes": 276770,
+      "sha256": "b0c66dc26a3cfd90fc88b90bd9666dbf8c8dcdfa3c336e8d55888da6261dad3f"
+    }
+  },
+  {
+    "name": "price_2024-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/price",
+      "params": {
+        "bzn": "DE-LU",
+        "start": "2024-01-01",
+        "end": "2024-12-31"
+      },
+      "body": null
+    },
+    "bytes": 150150,
+    "sha256": "50e26375364124d9e863beea8f459966806d7a5ac33e5282680c02cf7f92e863",
+    "retrieved": "2026-12-14T19:41:27.373959+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/price_2024-01-01.parquet",
+      "rows": 8784,
+      "bytes": 274262,
+      "sha256": "6a95aaa23db3f04e115f683afe2dd7a0b5802b9c83a434ee636a316ee77c0501"
+    }
+  },
+  {
+    "name": "price_2025-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/price",
+      "params": {
+        "bzn": "DE-LU",
+        "start": "2025-01-01",
+        "end": "2025-09-30"
+      },
+      "body": null
+    },
+    "bytes": 112879,
+    "sha256": "10108c051c1014a57b015b27f1459dc848bcc6e2aee3012d32997442a382f0d6",
+    "retrieved": "2026-12-14T19:41:33.549545+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/price_2025-01-01.parquet",
+      "rows": 6551,
+      "bytes": 205132,
+      "sha256": "d8cf9c708aa4acf2f07a0f7ef8f6fbfd0fa589918e9c53ec63599209809f2358"
+    }
+  },
+  {
+    "name": "price_2025-10-01",
+    "request": {
+      "url": "https://api.energy-charts.info/price",
+      "params": {
+        "bzn": "DE-LU",
+        "start": "2025-10-01",
+        "end": "2025-12-31"
+      },
+      "body": null
+    },
+    "bytes": 151831,
+    "sha256": "873e62f9bc2a9522656eb5a1d176ae3f916b68c576d1c9c54e0fe156af7c8305",
+    "retrieved": "2026-12-14T19:41:52.499528+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/price_2025-10-01.parquet",
+      "rows": 8836,
+      "bytes": 254597,
+      "sha256": "8eedb0fc741f10f31b2b20e6990923afb37cc8861e7506d3840f20ce2c54762b"
+    }
+  },
+  {
+    "name": "probe_cds",
+    "request": {
+      "url": "https://cds.climate.copernicus.eu/api/retrieve/v1/processes/reanalysis-era5-single-levels",
+      "params": {},
+      "body": null
+    },
+    "bytes": 15195,
+    "sha256": "0e81203e5cd1d9b7b805bd22a668e3d72ad618656cc4daafdf16158f02a63d24",
+    "retrieved": "2026-12-14T19:37:03.658950+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_dwd",
+    "request": {
+      "url": "https://opendata.dwd.de/weather/nwp/",
+      "params": {},
+      "body": null
+    },
+    "bytes": 507,
+    "sha256": "9b23af7bb5cf366daa55a9d8b8963f7a064b6b4447f1ffa5bd4be159e6ce612c",
+    "retrieved": "2026-12-14T19:38:58.879427+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_ecmwf_ifs025",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-01-01",
+        "end_date": "2024-01-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "ecmwf_ifs025"
+      },
+      "body": null
+    },
+    "bytes": 200025,
+    "sha256": "dbb1e4bdfe3c50dbbff57617419d6f5f40a4aabd0381678b05a2e4d2b707cd23",
+    "retrieved": "2026-12-14T19:41:39.005991+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_era5",
+    "request": {
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-01-01",
+        "end_date": "2024-01-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "models": "era5"
+      },
+      "body": null
+    },
+    "bytes": 190585,
+    "sha256": "5e3aa42b4f331d32a2af10be8c0e2629721dec2e77ccec942bf56c35677d26bb",
+    "retrieved": "2026-12-14T19:38:29.022886+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_flow",
+    "request": {
+      "url": "https://api.energy-charts.info/cbpf",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-01-31"
+      },
+      "body": null
+    },
+    "bytes": 263631,
+    "sha256": "c8b0a616efb5e2ecc1ea172c7d73bd8cba6eada19b024f3fe0b9a0f4788690e3",
+    "retrieved": "2026-12-14T19:37:22.650392+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_icon_eu",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-01-01",
+        "end_date": "2024-01-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "icon_eu"
+      },
+      "body": null
+    },
+    "bytes": 197882,
+    "sha256": "c4f696188b3ba3cf1662b9c9132f7397b05ed39d3b3fd095df8a86f93f36f6d8",
+    "retrieved": "2026-12-14T19:41:39.791699+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_icon_global",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-01-01",
+        "end_date": "2024-01-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "icon_global"
+      },
+      "body": null
+    },
+    "bytes": 197897,
+    "sha256": "1864fe5e2c94fdea8d4de707f71ad8917f8623c850ad25f3e2cdf955103cc412",
+    "retrieved": "2026-12-14T19:41:38.710343+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_ifs_run",
+    "request": {
+      "url": "https://single-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "models": "ecmwf_ifs",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation",
+        "run": "2024-06-01T00:00"
+      },
+      "body": null
+    },
+    "bytes": 46399,
+    "sha256": "1c49da3367fced3eebcca03ce0acf209011a26862143305bcd425d5268d0cf82",
+    "retrieved": "2026-12-14T19:44:44.433255+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_load",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-01-31",
+        "production_type": "load",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 56654,
+    "sha256": "7a265ce5f6d12ccec80936f2d69b900c5d06b6639722c828197feccd40c9ecf7",
+    "retrieved": "2026-12-14T19:40:44.700825+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_noaa",
+    "request": {
+      "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20240101/00/atmos/gfs.t00z.pgrb2.0p25.f024.idx",
+      "params": {},
+      "body": null
+    },
+    "bytes": 41245,
+    "sha256": "0da11c7fe828410a75e7830ce168a846649022ab98cb36dcbbd00d2591c9ec82",
+    "retrieved": "2026-12-14T19:41:34.046196+00:00",
+    "last_modified": "Mon, 01 Jan 2024 03:38:53 GMT"
+  },
+  {
+    "name": "probe_opsd",
+    "request": {
+      "url": "https://data.open-power-system-data.org/time_series/2020-10-06/datapackage.json",
+      "params": {},
+      "body": null
+    },
+    "bytes": 303438,
+    "sha256": "2f4b7ae48e1352deb1991728e013fe42e742af5e81a5140d87185e470cd0ac36",
+    "retrieved": "2026-12-14T19:37:03.155848+00:00",
+    "last_modified": "Wed, 07 Oct 2020 16:13:38 GMT"
+  },
+  {
+    "name": "probe_power",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-01-31"
+      },
+      "body": null
+    },
+    "bytes": 441696,
+    "sha256": "9ce34936431425bde3ead52c09ae3fb4451c1e1650a8920a6e342cdc132f3647",
+    "retrieved": "2026-12-14T19:39:55.583964+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_previous",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-01-01",
+        "end_date": "2024-01-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 198078,
+    "sha256": "2c5e39a78e6228237c64f776fd684cead7438cf2fba747e4b128b93439a67082",
+    "retrieved": "2026-12-14T19:38:15.404799+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_previousearly",
+    "request": {
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2021-12-01",
+        "end_date": "2021-12-31",
+        "hourly": "temperature_2m_previous_day1,wind_speed_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,shortwave_radiation_previous_day1",
+        "models": "gfs_global"
+      },
+      "body": null
+    },
+    "bytes": 196732,
+    "sha256": "ef42d20fc828238e79796797268c1eed23f87d57bae77585dbde9f752018c5bd",
+    "retrieved": "2026-12-14T19:45:32.001282+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_price",
+    "request": {
+      "url": "https://api.energy-charts.info/price",
+      "params": {
+        "bzn": "DE-LU",
+        "start": "2024-01-01",
+        "end": "2024-01-31"
+      },
+      "body": null
+    },
+    "bytes": 12829,
+    "sha256": "044cba021141d78d2d5c83b0f81356c2829c77a045cd4e91798fa4a1404a2797",
+    "retrieved": "2026-12-14T19:37:21.680396+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_solar",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-01-31",
+        "production_type": "solar",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 48027,
+    "sha256": "6d7facfe8a407adb41035a4cd46aacf37dcf3ec792e83b1af5e9c09da25fb5e8",
+    "retrieved": "2026-12-14T19:42:13.383158+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_stitched",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-01-01",
+        "end_date": "2024-01-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 191130,
+    "sha256": "d28f145a93f09a02472bdfabbefb345de7c8ea1921d4f7af311c2e4eaa1a86e0",
+    "retrieved": "2026-12-14T19:38:15.252384+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_stitchedearly",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2021-12-01",
+        "end_date": "2021-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 189455,
+    "sha256": "4c51d4e73b3cf02456da627d68cb1b114abea3e992a109ff5b299be8c9f0e889",
+    "retrieved": "2026-12-14T19:45:45.449538+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_wind_offshore",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-01-31",
+        "production_type": "wind_offshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 53489,
+    "sha256": "504e3860fa56895fb60a5ba054d57296346e1b4369837d4529c107476c680110",
+    "retrieved": "2026-12-14T19:44:28.941289+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "probe_wind_onshore",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-01-31",
+        "production_type": "wind_onshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 56116,
+    "sha256": "9435f8ee31b020334c0ce1f3f36e9bdff0e51c825130f65b5974bbfc69abf2ad",
+    "retrieved": "2026-12-14T19:41:32.504117+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "smard_generation_2019",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              1004067,
+              1001225,
+              1004068
+            ],
+            "region": "DE",
+            "timestamp_from": 1546297200000,
+            "timestamp_to": 1577833200000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2301244,
+    "sha256": "9f074919ec6a79928c5d88784fb4b513dd6d7a2916a277ba9ffc1cc672915626",
+    "retrieved": "2026-12-14T19:42:16.408921+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_2019.parquet",
+      "rows": 105120,
+      "bytes": 3060465,
+      "sha256": "43bfcd69f1069c70da25f1254250a361e34e502330fc76adbbf9f022f2f01d45"
+    }
+  },
+  {
+    "name": "smard_generation_2020",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              1004067,
+              1001225,
+              1004068
+            ],
+            "region": "DE",
+            "timestamp_from": 1577833200000,
+            "timestamp_to": 1609455600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2310898,
+    "sha256": "59c141e92a842acf999219bdd265f57734dc9a3c44de703f141d05bff015fe7e",
+    "retrieved": "2026-12-14T19:42:21.467496+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_2020.parquet",
+      "rows": 105408,
+      "bytes": 3073790,
+      "sha256": "17a01bf780b8fda9e8785ad783e060c981e6613b4c3a0998671371453cf82109"
+    }
+  },
+  {
+    "name": "smard_generation_2021",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              1004067,
+              1001225,
+              1004068
+            ],
+            "region": "DE",
+            "timestamp_from": 1609455600000,
+            "timestamp_to": 1640991600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2296655,
+    "sha256": "cbe7f3b3f3daf4d17a491d2719fea56334583e82482976edcee340f40bfa29cd",
+    "retrieved": "2026-12-14T19:42:26.381502+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_2021.parquet",
+      "rows": 105120,
+      "bytes": 3068445,
+      "sha256": "024b767a6417e84f939eaa0d9c75e860547cf17374281e97339de8dd4059c47c"
+    }
+  },
+  {
+    "name": "smard_generation_2022",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              1004067,
+              1001225,
+              1004068
+            ],
+            "region": "DE",
+            "timestamp_from": 1640991600000,
+            "timestamp_to": 1672527600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2300766,
+    "sha256": "11c90f79fd1305bfca7f877f9884453750e9d7f381bad7797ccc9a3ebdf49d61",
+    "retrieved": "2026-12-14T19:42:31.379155+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_2022.parquet",
+      "rows": 105120,
+      "bytes": 3070631,
+      "sha256": "9377379e1514fc6593ff734f6c167052ff4c3f42cc47b10b0b47c41b8d4f16e6"
+    }
+  },
+  {
+    "name": "smard_generation_2023",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              1004067,
+              1001225,
+              1004068
+            ],
+            "region": "DE",
+            "timestamp_from": 1672527600000,
+            "timestamp_to": 1704063600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2301143,
+    "sha256": "de2ae758c9f9ac10d1f0eb87ec85b8ff9af70c80297059ca260250f8fb969723",
+    "retrieved": "2026-12-14T19:42:36.156968+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_2023.parquet",
+      "rows": 105120,
+      "bytes": 3072350,
+      "sha256": "039102a54d59de7c71d3c2ea7ab7772dce6f10592be42fde1be290c4b0944592"
+    }
+  },
+  {
+    "name": "smard_generation_2024",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              1004067,
+              1001225,
+              1004068
+            ],
+            "region": "DE",
+            "timestamp_from": 1704063600000,
+            "timestamp_to": 1735686000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2313305,
+    "sha256": "4f18e96243118ca89bacb250dd856586a38bbdab8705e55c1648f5901dd87bb6",
+    "retrieved": "2026-12-14T19:42:51.757798+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_2024.parquet",
+      "rows": 105408,
+      "bytes": 3090838,
+      "sha256": "659a39771302a36dda2b686082cdf577bd862ddf43e162f40a5dd687558e5fb8"
+    }
+  },
+  {
+    "name": "smard_generation_2025",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              1004067,
+              1001225,
+              1004068
+            ],
+            "region": "DE",
+            "timestamp_from": 1735686000000,
+            "timestamp_to": 1767222000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2312854,
+    "sha256": "e567b19ffea32a2e83b08b771ac0ca5ccc628e3fa76329295143031fec75c675",
+    "retrieved": "2026-12-14T19:43:03.128844+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_2025.parquet",
+      "rows": 105120,
+      "bytes": 3225224,
+      "sha256": "06e4ba56ec2ad0b2fbd469cdc71e17e455fd152a93a0caaf8b5bba4d7436524f"
+    }
+  },
+  {
+    "name": "smard_generation_da_2019",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              2000123,
+              2003791,
+              2000125
+            ],
+            "region": "DE",
+            "timestamp_from": 1546297200000,
+            "timestamp_to": 1577833200000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2303389,
+    "sha256": "3e9e32784f70c05b7a024e3097edaaf0482bae3e5577fe15c766a2ca4818d250",
+    "retrieved": "2026-12-14T19:42:27.740422+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_da_2019.parquet",
+      "rows": 105120,
+      "bytes": 3057040,
+      "sha256": "686ef9d77f4c88b7d03832159abd8af8f0bcfce0ce6024239a205e7ac3569c3e"
+    }
+  },
+  {
+    "name": "smard_generation_da_2020",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              2000123,
+              2003791,
+              2000125
+            ],
+            "region": "DE",
+            "timestamp_from": 1577833200000,
+            "timestamp_to": 1609455600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2313826,
+    "sha256": "457d7030313183c6acd826e832f1fadafb4bc77a0c2340614eccbe9a3fab91c6",
+    "retrieved": "2026-12-14T19:42:41.579623+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_da_2020.parquet",
+      "rows": 105408,
+      "bytes": 3069364,
+      "sha256": "eb90496c19e46d4b9ccff85d215a19eba9810ac45de1d6525e2e9c453bd1c14c"
+    }
+  },
+  {
+    "name": "smard_generation_da_2021",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              2000123,
+              2003791,
+              2000125
+            ],
+            "region": "DE",
+            "timestamp_from": 1609455600000,
+            "timestamp_to": 1640991600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2299059,
+    "sha256": "aa7952ab81495bd74da9305007796eb64449cbd1ef112c4ab0b7f56d5c181cb8",
+    "retrieved": "2026-12-14T19:43:01.816706+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_da_2021.parquet",
+      "rows": 105120,
+      "bytes": 3064128,
+      "sha256": "9f71e7a7afc110493a03d7648cdf63acf382284fdae4f13ef5a8d71e70bd0d1e"
+    }
+  },
+  {
+    "name": "smard_generation_da_2022",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              2000123,
+              2003791,
+              2000125
+            ],
+            "region": "DE",
+            "timestamp_from": 1640991600000,
+            "timestamp_to": 1672527600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2302217,
+    "sha256": "57b5774a450b01d7b0806aac7d87e9fa8a8554348a9e7d69fcaf31f6899e926e",
+    "retrieved": "2026-12-14T19:43:21.710096+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_da_2022.parquet",
+      "rows": 105120,
+      "bytes": 3061969,
+      "sha256": "0f8e6b6dec52bfda15908b35dd9fbf11e466dd5a04cbdee80518b5f9fd29cdcc"
+    }
+  },
+  {
+    "name": "smard_generation_da_2023",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              2000123,
+              2003791,
+              2000125
+            ],
+            "region": "DE",
+            "timestamp_from": 1672527600000,
+            "timestamp_to": 1704063600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2303823,
+    "sha256": "72115421d034d85031355692c6449510dc40bf4528e5a81d746aceb63e10ee15",
+    "retrieved": "2026-12-14T19:43:40.507483+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_da_2023.parquet",
+      "rows": 105120,
+      "bytes": 3061817,
+      "sha256": "a6a383a3e0f39ea829f5bcbce25905563e97dd6f3de945d2b071ab97a53fefa0"
+    }
+  },
+  {
+    "name": "smard_generation_da_2024",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              2000123,
+              2003791,
+              2000125
+            ],
+            "region": "DE",
+            "timestamp_from": 1704063600000,
+            "timestamp_to": 1735686000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2317634,
+    "sha256": "8df7b7e96c54d26eb6f81462c2bc32859dfb6a8e50065ba6bb72d5e1b0e07d03",
+    "retrieved": "2026-12-14T19:44:00.206228+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_da_2024.parquet",
+      "rows": 105408,
+      "bytes": 3075647,
+      "sha256": "a2d6489a0f141cda18b85222dc25feac2b90aae58171e16f1a7d54cfc568726f"
+    }
+  },
+  {
+    "name": "smard_generation_da_2025",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              2000123,
+              2003791,
+              2000125
+            ],
+            "region": "DE",
+            "timestamp_from": 1735686000000,
+            "timestamp_to": 1767222000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 2312027,
+    "sha256": "0b87c1b1e9346d7bd05aa62a5d8a250b49a761014086cb654e17c70034f21701",
+    "retrieved": "2026-12-14T19:44:18.740826+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_generation_da_2025.parquet",
+      "rows": 105120,
+      "bytes": 3114752,
+      "sha256": "44ebdbe39d41acc3cc407649db058fa228687deab1594fb3ad7f59052d3e6d9e"
+    }
+  },
+  {
+    "name": "smard_generation_da_sample",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              2000123,
+              2003791,
+              2000125
+            ],
+            "region": "DE",
+            "timestamp_from": 1704063600000,
+            "timestamp_to": 1706742000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 197376,
+    "sha256": "647169237d6ec96e22d8dda89c7495e61cd66d92014f919906c4a1c815c95fb0",
+    "retrieved": "2026-12-14T19:42:13.920108+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "smard_generation_sample",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              1004067,
+              1001225,
+              1004068
+            ],
+            "region": "DE",
+            "timestamp_from": 1704063600000,
+            "timestamp_to": 1706742000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 196867,
+    "sha256": "21ab90f540cdd49be751c0a9fcc3885d9104b24e8f645a968d141225b8d9d7fd",
+    "retrieved": "2026-12-14T19:42:02.803017+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "smard_load_2019",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              5000410
+            ],
+            "region": "DE",
+            "timestamp_from": 1546297200000,
+            "timestamp_to": 1577833200000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1852809,
+    "sha256": "b9546e917d55d08f3df56841ae2999a28cc0cc038629663d09752991712f2342",
+    "retrieved": "2026-12-14T19:41:32.568057+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_2019.parquet",
+      "rows": 35040,
+      "bytes": 1064059,
+      "sha256": "97bcf58b17b1c1bced30d8511426d5fae4169bf3c09a4fe53ce8763fa0e0f615"
+    }
+  },
+  {
+    "name": "smard_load_2020",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              5000410
+            ],
+            "region": "DE",
+            "timestamp_from": 1577833200000,
+            "timestamp_to": 1609455600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1857208,
+    "sha256": "0a901a9c98165bc7a0c44ffba7004f56aab1327c89291f13264bf9372547f7fe",
+    "retrieved": "2026-12-14T19:41:36.581792+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_2020.parquet",
+      "rows": 35136,
+      "bytes": 1067501,
+      "sha256": "238bee233c0fe79e08456f16c8f5f3fff665115485f0873f9e6a2a810c7ab5c9"
+    }
+  },
+  {
+    "name": "smard_load_2021",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              5000410
+            ],
+            "region": "DE",
+            "timestamp_from": 1609455600000,
+            "timestamp_to": 1640991600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1853300,
+    "sha256": "e3de08c9ceebad3b012f29bf59656bd77f5fdee9683853446a4d3cd0810a9c20",
+    "retrieved": "2026-12-14T19:41:41.157104+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_2021.parquet",
+      "rows": 35040,
+      "bytes": 1065798,
+      "sha256": "719d493413c23eda28d5f7db45c13669cb3236ab4f0f4a210d112b2a137cbe06"
+    }
+  },
+  {
+    "name": "smard_load_2022",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              5000410
+            ],
+            "region": "DE",
+            "timestamp_from": 1640991600000,
+            "timestamp_to": 1672527600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1852306,
+    "sha256": "5cfe3a96554f17f3485ced81030b84cb5a357386513134b9ee063aca875953d5",
+    "retrieved": "2026-12-14T19:41:44.911749+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_2022.parquet",
+      "rows": 35040,
+      "bytes": 1063723,
+      "sha256": "2e33541a36e419a9a9099086a43f73abf15affc62d8b67fc7752dfde6466c41f"
+    }
+  },
+  {
+    "name": "smard_load_2023",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              5000410
+            ],
+            "region": "DE",
+            "timestamp_from": 1672527600000,
+            "timestamp_to": 1704063600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1850872,
+    "sha256": "8ea3c30cd0fad9d583431b2bae6f896e92cabbedd6a47a36ae5bd92e80b4cd4f",
+    "retrieved": "2026-12-14T19:41:49.678198+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_2023.parquet",
+      "rows": 35040,
+      "bytes": 1060274,
+      "sha256": "b04ae54600f83d5d0925d5ecdba9fb99ed507307c5f8b8fb7e21f3fe36200e62"
+    }
+  },
+  {
+    "name": "smard_load_2024",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              5000410
+            ],
+            "region": "DE",
+            "timestamp_from": 1704063600000,
+            "timestamp_to": 1735686000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1856559,
+    "sha256": "2b2849d9f42360f426e0a532175e1747f89ebee5503f0bb7af40da9b0ba5ba9c",
+    "retrieved": "2026-12-14T19:41:53.838638+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_2024.parquet",
+      "rows": 35136,
+      "bytes": 1066517,
+      "sha256": "3272f6850e41817a3d20a1e7f647f93445bfe20ca02c5f4c45fd51b1763c900b"
+    }
+  },
+  {
+    "name": "smard_load_2025",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              5000410
+            ],
+            "region": "DE",
+            "timestamp_from": 1735686000000,
+            "timestamp_to": 1767222000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1851649,
+    "sha256": "7871008ff0ceff0788e44bffc91a690dd005e1fe622b234ba207637abb39a7d7",
+    "retrieved": "2026-12-14T19:41:59.425913+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_2025.parquet",
+      "rows": 35040,
+      "bytes": 1170587,
+      "sha256": "29006b3ff204d3aecffe9cd043f706004b5b8260490f217733f1675ba2127d1d"
+    }
+  },
+  {
+    "name": "smard_load_da_2019",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              6000411
+            ],
+            "region": "DE",
+            "timestamp_from": 1546297200000,
+            "timestamp_to": 1577833200000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1852225,
+    "sha256": "c5ebd744608a26a9eeb8888682ee44006830898dd0169edb557de2b0ab92ec47",
+    "retrieved": "2026-12-14T19:41:33.906259+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_da_2019.parquet",
+      "rows": 35040,
+      "bytes": 1062466,
+      "sha256": "d68a80652017ad388ea664afd83840b3d8279686038b734c77f03040ee14f9a9"
+    }
+  },
+  {
+    "name": "smard_load_da_2020",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              6000411
+            ],
+            "region": "DE",
+            "timestamp_from": 1577833200000,
+            "timestamp_to": 1609455600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1856056,
+    "sha256": "438062fc1db89d54082a61f656982c9161d87add00b139469ffe9a352f3701f2",
+    "retrieved": "2026-12-14T19:41:38.637893+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_da_2020.parquet",
+      "rows": 35136,
+      "bytes": 1065716,
+      "sha256": "4239f4391fd8b08d6777d28d0d8f89e68e33822343ada5e191863f64082ae64b"
+    }
+  },
+  {
+    "name": "smard_load_da_2021",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              6000411
+            ],
+            "region": "DE",
+            "timestamp_from": 1609455600000,
+            "timestamp_to": 1640991600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1853119,
+    "sha256": "a74976bdbf3f46defa8cf029599ea34552deb5eafe64f7cbd226a251abfecef1",
+    "retrieved": "2026-12-14T19:41:44.504797+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_da_2021.parquet",
+      "rows": 35040,
+      "bytes": 1064154,
+      "sha256": "1dcc59bc8073df8c6395fd95f755ed11caac2a334a7af54bfb56a9ba93c48b81"
+    }
+  },
+  {
+    "name": "smard_load_da_2022",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              6000411
+            ],
+            "region": "DE",
+            "timestamp_from": 1640991600000,
+            "timestamp_to": 1672527600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1852950,
+    "sha256": "71f480c4e7327b97a7e8b9cd5f81f177fb97abde481387f003d275a8dfc48955",
+    "retrieved": "2026-12-14T19:41:48.984164+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_da_2022.parquet",
+      "rows": 35040,
+      "bytes": 1061668,
+      "sha256": "d7ba92735ff3c84c2e1af9ed2f46d48dad739d319cba5fc726302d0f3794ab56"
+    }
+  },
+  {
+    "name": "smard_load_da_2023",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              6000411
+            ],
+            "region": "DE",
+            "timestamp_from": 1672527600000,
+            "timestamp_to": 1704063600000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1850714,
+    "sha256": "b2a769558dbb76a8cbee5a834e6cf130b5842f3dcfa7d6cd2a662f6468d13077",
+    "retrieved": "2026-12-14T19:41:53.528303+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_da_2023.parquet",
+      "rows": 35040,
+      "bytes": 1060376,
+      "sha256": "f8d00b30cb2c8a54f53c93181f2b07fdad40c4cfd0d785361cdb1725f15624f2"
+    }
+  },
+  {
+    "name": "smard_load_da_2024",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              6000411
+            ],
+            "region": "DE",
+            "timestamp_from": 1704063600000,
+            "timestamp_to": 1735686000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1856615,
+    "sha256": "adb20231cef96cdd583dc8570a1ec236d7cd202a172e8ae35686d157f6b856e5",
+    "retrieved": "2026-12-14T19:42:00.915034+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_da_2024.parquet",
+      "rows": 35136,
+      "bytes": 1063514,
+      "sha256": "1dfbb5ca7e760da10a600b5b9c348835d96b551752af3f9efef00f5a8fa58bba"
+    }
+  },
+  {
+    "name": "smard_load_da_2025",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              6000411
+            ],
+            "region": "DE",
+            "timestamp_from": 1735686000000,
+            "timestamp_to": 1767222000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 1852399,
+    "sha256": "41125086971b93318949312bcc669a1762dbfec832c76f0d06dff8aae5973544",
+    "retrieved": "2026-12-14T19:42:12.245832+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/smard_load_da_2025.parquet",
+      "rows": 35040,
+      "bytes": 1075262,
+      "sha256": "a94605546795627ffdbde808448d61b7e66a17a0dae5e30a45ce37bd442b978b"
+    }
+  },
+  {
+    "name": "smard_load_da_sample",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              6000411
+            ],
+            "region": "DE",
+            "timestamp_from": 1704063600000,
+            "timestamp_to": 1706742000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 157497,
+    "sha256": "84959210acada8a07153e51848731b36829b2ec3016644cffe356574d84f1099",
+    "retrieved": "2026-12-14T19:41:25.679449+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "smard_load_sample",
+    "request": {
+      "url": "https://www.smard.de/nip-download-manager/nip/download/market-data",
+      "params": null,
+      "body": {
+        "request_form": [
+          {
+            "format": "CSV",
+            "moduleIds": [
+              5000410
+            ],
+            "region": "DE",
+            "timestamp_from": 1704063600000,
+            "timestamp_to": 1706742000000,
+            "type": "discrete",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "bytes": 157494,
+    "sha256": "d2b7a79407e0594d7541455e6135e7f8546949e7003a6be24dc531c66d58a372",
+    "retrieved": "2026-12-14T19:41:23.797082+00:00",
+    "last_modified": null
+  },
+  {
+    "name": "solar_2019-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2019-01-01",
+        "end": "2019-12-31",
+        "production_type": "solar",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 584124,
+    "sha256": "f2321c56c87f792c4f6ce61556251b1ecc8ad4678dc139ac562af82ba47d44c3",
+    "retrieved": "2026-12-14T19:42:36.845534+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/solar_2019-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1033202,
+      "sha256": "b0de9d37f35fbe2020559335cf1c42eef7056c1a1d8910dc1c7b717bbd56852e"
+    }
+  },
+  {
+    "name": "solar_2020-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2020-01-01",
+        "end": "2020-12-31",
+        "production_type": "solar",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 586911,
+    "sha256": "111295e15615ffe940b184fc4be147f5ac57ec1b7a9dccf191483aed6d248904",
+    "retrieved": "2026-12-14T19:42:38.155811+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/solar_2020-01-01.parquet",
+      "rows": 35136,
+      "bytes": 1045198,
+      "sha256": "3d4e99736a440a12ba8872ca132041543a4c9731494e3fa8e5f45513014473fe"
+    }
+  },
+  {
+    "name": "solar_2021-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2021-01-01",
+        "end": "2021-12-31",
+        "production_type": "solar",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 585534,
+    "sha256": "566a1fc1a0586c3ac357d2dd24d53908cfacf32c93a3d93d9e58d1dd729461cd",
+    "retrieved": "2026-12-14T19:42:39.504536+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/solar_2021-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1037685,
+      "sha256": "a7557f70cfcedd70ed93732823073f1976a1632075f90ab4c468ae062d864333"
+    }
+  },
+  {
+    "name": "solar_2022-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "production_type": "solar",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 586934,
+    "sha256": "6a2415cca65706d06fa7d5d6addc02406ac35c05124a9c2f19e7e7475349dfcf",
+    "retrieved": "2026-12-14T19:43:06.573466+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/solar_2022-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1036146,
+      "sha256": "cb68500c8374d8228587544e3fdc327849285d1c39b3a0684611313238fc974f"
+    }
+  },
+  {
+    "name": "solar_2023-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2023-01-01",
+        "end": "2023-12-31",
+        "production_type": "solar",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 586834,
+    "sha256": "0d0544806706d6839b01b77c6b63b4b800994f5170adbe01675cdc9c066bbf4b",
+    "retrieved": "2026-12-14T19:43:30.785479+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/solar_2023-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1038277,
+      "sha256": "a4969af5a0879fa0bfa63fba383b6c87eba525ce2c87ca683cabbe8014fcd0b0"
+    }
+  },
+  {
+    "name": "solar_2024-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "production_type": "solar",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 589603,
+    "sha256": "9051b7fa118b51a4096a46b3f539a9fa250ceca56f8cfd1b3265592a4983d68f",
+    "retrieved": "2026-12-14T19:43:34.641891+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/solar_2024-01-01.parquet",
+      "rows": 35136,
+      "bytes": 1039716,
+      "sha256": "7a46a62a46590fb2a685313a9bf38f6528070090081a033022361036081ba17a"
+    }
+  },
+  {
+    "name": "solar_2025-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "production_type": "solar",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 589745,
+    "sha256": "3795f7d787169d435d157385660497c4b6c97dee270308249147399bf2b31345",
+    "retrieved": "2026-12-14T19:43:47.706806+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/solar_2025-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1038594,
+      "sha256": "e87754bafbd851a9937c35a3df77c3df5f5f6851cd80f21d8e1bf39d37427052"
+    }
+  },
+  {
+    "name": "stitched_2019-01-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2019-01-01",
+        "end_date": "2019-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1106276,
+    "sha256": "515343423d311ca81d6de10d4b123e88dd6c7ea66ca1a35f2f9c19f50ce32aca",
+    "retrieved": "2026-12-14T19:52:39.644854+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2019-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3566260,
+      "sha256": "a53ba5f43676a4e0053aef61afbfffc4fa45d6266e1e779e4fd9468641824e45"
+    }
+  },
+  {
+    "name": "stitched_2019-07-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2019-07-01",
+        "end_date": "2019-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1129033,
+    "sha256": "16a2896e35cfba340658f14784af84f6e674e4738bc64d45ec32d24ba878e5b3",
+    "retrieved": "2026-12-14T19:52:40.597116+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2019-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3641061,
+      "sha256": "1560510fffc2b37d2903003b6adb3a0ca2d9e56567770fc6ea8cf37699df52e8"
+    }
+  },
+  {
+    "name": "stitched_2020-01-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2020-01-01",
+        "end_date": "2020-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1112035,
+    "sha256": "6ea2aac19ce23352450d449f6711b8ba481fd65dd82cf20a90775856ac2093b0",
+    "retrieved": "2026-12-14T19:52:41.589486+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2020-01-01.parquet",
+      "rows": 131040,
+      "bytes": 3583303,
+      "sha256": "4dea512ba1b74c8284047477567c78940ffabecad2caccd76d11d2d419767f44"
+    }
+  },
+  {
+    "name": "stitched_2020-07-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2020-07-01",
+        "end_date": "2020-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1128546,
+    "sha256": "e04cce5cd12a921ad616cc1de4c6048c0563c2137d3102ad0f9354b4871f2d3c",
+    "retrieved": "2026-12-14T19:52:42.562882+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2020-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3641337,
+      "sha256": "47bd027d10e0243772837c9a0d0d9bd83ae80c9205d09234787372d836d6f3d9"
+    }
+  },
+  {
+    "name": "stitched_2021-01-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2021-01-01",
+        "end_date": "2021-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1104287,
+    "sha256": "f2cb796da69251d16ba4e914754fea08c20b5c4beb8f001b537cf83f526c9d4c",
+    "retrieved": "2026-12-14T19:46:42.239244+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2021-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3563187,
+      "sha256": "271b7c761d9019f15998deecadf0c5df44ee1345326182560228daa70ca233ba"
+    }
+  },
+  {
+    "name": "stitched_2021-07-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2021-07-01",
+        "end_date": "2021-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1128487,
+    "sha256": "7045abf163b570e81f25b0e4d7d34614d9b00a719ab77f8b3f3ce0782053e281",
+    "retrieved": "2026-12-14T19:46:43.196851+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2021-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3640527,
+      "sha256": "b927887d6df0fb47d39e140e5ef10bf8b7ab0501141b473931838151f193ef17"
+    }
+  },
+  {
+    "name": "stitched_2022-01-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2022-01-01",
+        "end_date": "2022-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1106716,
+    "sha256": "af2fe506e1a7189784dfa2bceaef25ab0693348d6a151f312e3f6d38e19118ae",
+    "retrieved": "2026-12-14T19:44:04.569535+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2022-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3567484,
+      "sha256": "f63633d5059b888b2aedf62351f517be3eef6f0a325f0af818621146cc16da0c"
+    }
+  },
+  {
+    "name": "stitched_2022-07-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2022-07-01",
+        "end_date": "2022-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1129895,
+    "sha256": "e999d5514c1bf6755b633daeba0d9672eed318b99fcda1fb8e9a0f87192bc60c",
+    "retrieved": "2026-12-14T19:44:26.681845+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2022-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3642454,
+      "sha256": "8832d4b53cf2bc35cda01751ce7b9cb1db1ef5bfd8dbfebf8a88233fb9f0a359"
+    }
+  },
+  {
+    "name": "stitched_2023-01-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2023-01-01",
+        "end_date": "2023-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1104656,
+    "sha256": "63661f623d8254ef5289cf5caee41bed74f41bc16c484842639e55a59492da8c",
+    "retrieved": "2026-12-14T19:44:44.468151+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2023-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3569929,
+      "sha256": "cfa13f245f4a669d962074cc14e099e29a0d8fd97667eb2c05fff35b9bcb6105"
+    }
+  },
+  {
+    "name": "stitched_2023-07-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2023-07-01",
+        "end_date": "2023-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1133120,
+    "sha256": "7cc4d4f517d6def0b0bd1e255d9cd631a73110ccd63fc72c9e4048f1a8a46e54",
+    "retrieved": "2026-12-14T19:45:10.653569+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2023-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3622300,
+      "sha256": "93dc5342a3fb831d4d7c3ba8a6c6486647b9870613b34dcdf0b5991053ea6262"
+    }
+  },
+  {
+    "name": "stitched_2024-01-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-01-01",
+        "end_date": "2024-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1115844,
+    "sha256": "035e5506e657799d3cea524faf5741decaa4694b23fafd9c46a5720ec160db14",
+    "retrieved": "2026-12-14T19:45:31.997057+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2024-01-01.parquet",
+      "rows": 131040,
+      "bytes": 3585444,
+      "sha256": "99db68355a5f4bb068f7854ffd565e69acb1d7d489f311ef027ba53515d50d84"
+    }
+  },
+  {
+    "name": "stitched_2024-07-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2024-07-01",
+        "end_date": "2024-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1128123,
+    "sha256": "720e3486bd54c66c8f18b134c4b2b4cc4048caab100f487a2fdac1a91b060bba",
+    "retrieved": "2026-12-14T19:45:45.427457+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2024-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3644867,
+      "sha256": "f1c0849207f543db1a06774194bcacfd92a7056aca336f915bead4180b5d2d3d"
+    }
+  },
+  {
+    "name": "stitched_2025-01-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2025-01-01",
+        "end_date": "2025-06-30",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1105764,
+    "sha256": "fb2df2e04587989e35178329c3860b407060b52f35c85561d2ded2978dbeb6c3",
+    "retrieved": "2026-12-14T19:45:57.652018+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2025-01-01.parquet",
+      "rows": 130320,
+      "bytes": 3564119,
+      "sha256": "160f21c05f2af7df727bf696877a0044a23a6060b0f9be3b0937386d114c4c1f"
+    }
+  },
+  {
+    "name": "stitched_2025-07-01",
+    "request": {
+      "url": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "params": {
+        "latitude": "54.2,53.6,52.4,50.9,48.3,54.5",
+        "longitude": "9.6,8.6,12.7,10.4,11.5,6.4",
+        "cell_selection": "nearest",
+        "wind_speed_unit": "ms",
+        "timezone": "GMT",
+        "start_date": "2025-07-01",
+        "end_date": "2025-12-31",
+        "hourly": "temperature_2m,wind_speed_10m,wind_speed_100m,wind_direction_100m,shortwave_radiation"
+      },
+      "body": null
+    },
+    "bytes": 1130145,
+    "sha256": "2675de7220d905b664a968ea4913891e1af2237a28a8fcd62055900818b98aba",
+    "retrieved": "2026-12-14T19:46:08.670633+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/stitched_2025-07-01.parquet",
+      "rows": 132480,
+      "bytes": 3643964,
+      "sha256": "d604496298f64cb70cddc77a7bc6898b039cba0428e79e5207918cf5b5df580b"
+    }
+  },
+  {
+    "name": "wind_offshore_2019-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2019-01-01",
+        "end": "2019-12-31",
+        "production_type": "wind_offshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 624199,
+    "sha256": "88c99786e5f17af0a699bd40896517baf375c4d68d7979652a654824eb6b6cae",
+    "retrieved": "2026-12-14T19:45:01.736078+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_offshore_2019-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1076076,
+      "sha256": "5232d2e9d482bfcf7348d86ccb1a683b638325d74f9abc960ede507e4b073069"
+    }
+  },
+  {
+    "name": "wind_offshore_2020-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2020-01-01",
+        "end": "2020-12-31",
+        "production_type": "wind_offshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 624909,
+    "sha256": "1910350e4553b0459b641472670a4b8d38f7be2c976bb50bf13d05452644ae20",
+    "retrieved": "2026-12-14T19:45:11.229738+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_offshore_2020-01-01.parquet",
+      "rows": 35136,
+      "bytes": 1092623,
+      "sha256": "0eef60cb4b7356615a0fd13af770575e247af09e5098ddd742cd24069f183f8d"
+    }
+  },
+  {
+    "name": "wind_offshore_2021-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2021-01-01",
+        "end": "2021-12-31",
+        "production_type": "wind_offshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 620801,
+    "sha256": "5bf8c502c7a22375547db50ce3ee483d14b21ea25809e165ce74ebb934f19393",
+    "retrieved": "2026-12-14T19:45:18.347553+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_offshore_2021-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1083212,
+      "sha256": "832b40d1f5828a5543de1041011d7e031b4d83c261287809234703c532c274cb"
+    }
+  },
+  {
+    "name": "wind_offshore_2022-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "production_type": "wind_offshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 621587,
+    "sha256": "d4a1b5212275c8a176b5f3860c923a482bddd312599ab15e72777f26eeb1aa6c",
+    "retrieved": "2026-12-14T19:45:20.350358+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_offshore_2022-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1080843,
+      "sha256": "b9e585cb568e2f6749a588183124ed613d1e625e581a29cd8885bd36b4d466f4"
+    }
+  },
+  {
+    "name": "wind_offshore_2023-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2023-01-01",
+        "end": "2023-12-31",
+        "production_type": "wind_offshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 621686,
+    "sha256": "79c978a65e8e6d8d4718d8d6f38934b76a3d1d63f830dafd92f3553ebdf4a1e6",
+    "retrieved": "2026-12-14T19:45:36.036350+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_offshore_2023-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1080645,
+      "sha256": "349a1f71bb8af87d2b392368e87121933c85cf0a7422c0ceff1982bd195a49db"
+    }
+  },
+  {
+    "name": "wind_offshore_2024-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "production_type": "wind_offshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 625419,
+    "sha256": "78486f46544da02e5a094c34eb8758b885e1ea8054574540ce2c005012a29139",
+    "retrieved": "2026-12-14T19:46:00.360401+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_offshore_2024-01-01.parquet",
+      "rows": 35136,
+      "bytes": 1083441,
+      "sha256": "2b467f71f43d5a7b6d5445f485cbd4dc6c8cec3654598e45c352f4025daa33ab"
+    }
+  },
+  {
+    "name": "wind_offshore_2025-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "production_type": "wind_offshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 623165,
+    "sha256": "1524dbfead33650321e5796070f8a009bf20a50f77a0ef4e1f4bb1a516e70e2c",
+    "retrieved": "2026-12-14T19:46:02.216721+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_offshore_2025-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1081288,
+      "sha256": "2ea59a396274ad22913042cb234f6c69a90afaffb0f2bc073c52836444f9f74b"
+    }
+  },
+  {
+    "name": "wind_onshore_2019-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2019-01-01",
+        "end": "2019-12-31",
+        "production_type": "wind_onshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 645859,
+    "sha256": "d9e7b1c483f9a66bd282231374eca6900d5dc4e59fb0d2eaa6a8698220df1e52",
+    "retrieved": "2026-12-14T19:41:34.526903+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_onshore_2019-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1110243,
+      "sha256": "1e06a3b815f30a2c0b4c740fe36d3bdbee0070b0a23e97ae8c613223ddfd62b9"
+    }
+  },
+  {
+    "name": "wind_onshore_2020-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2020-01-01",
+        "end": "2020-12-31",
+        "production_type": "wind_onshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 648037,
+    "sha256": "3d82c13d832275ea8d2ba53940d65dab6e1f3c7c0d1e7026d978b7130bf563a5",
+    "retrieved": "2026-12-14T19:41:52.414847+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_onshore_2020-01-01.parquet",
+      "rows": 35136,
+      "bytes": 1121810,
+      "sha256": "0d3b8a3f070e9d75cb65eb766c6e21f9469de61fc239cc56d8f64dddbc6c4afe"
+    }
+  },
+  {
+    "name": "wind_onshore_2021-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2021-01-01",
+        "end": "2021-12-31",
+        "production_type": "wind_onshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 643067,
+    "sha256": "460d3bad5a5890fe2457b6be9c6c838b61bb7aa22ffca8b1a29b255aa1eca9f0",
+    "retrieved": "2026-12-14T19:41:58.480997+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_onshore_2021-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1112130,
+      "sha256": "decf4d5f2b21e2c18a56651277309927fa6fdd0334517a43d7125a5f46d1ed9c"
+    }
+  },
+  {
+    "name": "wind_onshore_2022-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "production_type": "wind_onshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 644780,
+    "sha256": "8feb201fbf3e9f219688a4221aa9fe9b72ce2a540250943d4eca8a59793294be",
+    "retrieved": "2026-12-14T19:42:04.593429+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_onshore_2022-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1109970,
+      "sha256": "9e6615018de9e9f013a4933ac5f13537391cdb3ce8aa5e8fc0727a885de47617"
+    }
+  },
+  {
+    "name": "wind_onshore_2023-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2023-01-01",
+        "end": "2023-12-31",
+        "production_type": "wind_onshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 648542,
+    "sha256": "f4084efd27e2ee331dacd283932a2a10db7c14457514d4f45805611ff3420977",
+    "retrieved": "2026-12-14T19:42:10.147177+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_onshore_2023-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1125040,
+      "sha256": "bcb246e93fbe9622f4582739bf31aaedd6116a67d65e066bb2b3ee45adc2f03d"
+    }
+  },
+  {
+    "name": "wind_onshore_2024-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "production_type": "wind_onshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 649044,
+    "sha256": "9b4be5ced3b65eb65baed160e10e590a210895a237504f69c050e8fb011f4e01",
+    "retrieved": "2026-12-14T19:42:11.572695+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_onshore_2024-01-01.parquet",
+      "rows": 35136,
+      "bytes": 1125185,
+      "sha256": "aa058bdc0aed01a4a1424c85bccbd68658ac734a33db6bbbd472e57176a18df7"
+    }
+  },
+  {
+    "name": "wind_onshore_2025-01-01",
+    "request": {
+      "url": "https://api.energy-charts.info/public_power_forecast",
+      "params": {
+        "country": "de",
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "production_type": "wind_onshore",
+        "forecast_type": "day-ahead"
+      },
+      "body": null
+    },
+    "bytes": 647417,
+    "sha256": "d679144ecff933166c958389784f84d3ef7343b817bff027525b512206e45645",
+    "retrieved": "2026-12-14T19:42:12.990471+00:00",
+    "last_modified": null,
+    "silver": {
+      "path": "data/silver/wind_onshore_2025-01-01.parquet",
+      "rows": 35040,
+      "bytes": 1111724,
+      "sha256": "779e001af28b960b90491dba6268cceeb1518ce159281a7566700f423d759c9f"
+    }
+  }
+]

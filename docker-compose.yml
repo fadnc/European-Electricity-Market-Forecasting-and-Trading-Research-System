@@ -1,0 +1,31 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports: ["127.0.0.1:${API_PORT:-8000}:8000"]
+    environment:
+      ENERGY_MODE: ${ENERGY_MODE:-demo}
+    volumes:
+      - ./data/gold/v3:/work/data/gold/v3:ro
+      - ./artifacts/phase4:/work/artifacts/phase4:ro
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8000/ready')"]
+      interval: 15s
+      timeout: 8s
+      retries: 5
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    ports: ["127.0.0.1:${UI_PORT:-8501}:8501"]
+    environment:
+      ENERGY_MODE: ${ENERGY_MODE:-demo}
+    volumes:
+      - ./data/gold/v3:/work/data/gold/v3:ro
+      - ./artifacts/phase4:/work/artifacts/phase4:ro
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 15s
+      timeout: 8s
+      retries: 5

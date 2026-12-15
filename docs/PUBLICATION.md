@@ -1,0 +1,9 @@
+# Proposed v1.0.0 snapshot
+
+The maintained research history and the proposed public snapshot have different contents. Archive hashes refer to the archival repository and its original local artifacts. Public notebooks retain explanatory text, code and execution order, with stored outputs cleared. Scientific reports preserve results, with links to omitted material explicitly labelled. The development EDA includes a local-only table of timestamped data points, which is withheld in the snapshot. The frozen protocol, addendum, evaluation receipt and original local research conclusions remain intact.
+
+Run `python scripts/stage_publication.py --output "<new directory>"` from the audited development repository after committing changes. The command exports a fresh review directory from Git, writes an exact inventory with hashes alongside it and creates no branches or remote objects. The inventory is the review surface. Review redistribution decisions before publishing that exact tree. Preserve the archival clone.
+
+The proposed snapshot includes original software under [MIT](../LICENSE), documentation, synthetic screenshot, aggregate tables, source provenance, reproducibility commands and all test sources. The export generates a demo-only checksum map for the edited report copies. Local replay still verifies the original archival report hashes. The export omits local market data, replay files, model binaries, credentials, original historical screenshots, chart bundles, notebook outputs, transient acquisition logs and development history. [Notices](THIRD_PARTY_NOTICES.md)
+
+The public demo can run the application checks without model files. The research audit uses the original Git history and local data and will fail when those inputs are missing. Reproducing the sealed archive requires the original data vintage. [Reproducibility](REPRODUCIBILITY.md)

@@ -1,0 +1,259 @@
+{
+  "mode": "offline",
+  "median_ms": 7.14,
+  "cases": [
+    {
+      "question": "What was the frozen price champion?",
+      "tool": "metrics",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P03_36m \u00b7 MAE = 26.5758 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_leaderboard.csv]\nFrozen price champion retained. A secondary model scored lower test MAE.",
+      "ms": 31.12
+    },
+    {
+      "question": "How much did it improve over daily persistence?",
+      "tool": "metrics",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P03_36m \u00b7 MAE improvement vs price_day1 = 15.3985 % \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_leaderboard.csv]\nFrozen price champion retained. A secondary model scored lower test MAE.",
+      "ms": 9.29
+    },
+    {
+      "question": "Did predicted fundamentals reliably improve price forecasting?",
+      "tool": "compare",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P03_lgb minus P09_lgb \u00b7 MAE gain = 0.735542 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_bootstrap.csv]\nP03_lgb minus P09_lgb \u00b7 MAE low = -0.126983 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_bootstrap.csv]\nP03_lgb minus P09_lgb \u00b7 MAE high = 1.60235 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_bootstrap.csv]\nThe consistent cascade hypothesis is unsupported. Comparing P09 with the champion changes both window and features. The matched interval includes zero.",
+      "ms": 6.83
+    },
+    {
+      "question": "Why is the P09 comparison against the champion confounded?",
+      "tool": "compare",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P03_lgb minus P09_lgb \u00b7 MAE gain = 0.735542 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_bootstrap.csv]\nP03_lgb minus P09_lgb \u00b7 MAE low = -0.126983 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_bootstrap.csv]\nP03_lgb minus P09_lgb \u00b7 MAE high = 1.60235 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_bootstrap.csv]\nThe consistent cascade hypothesis is unsupported. Comparing P09 with the champion changes both window and features. The matched interval includes zero.",
+      "ms": 3.93
+    },
+    {
+      "question": "How accurate was negative-price classification?",
+      "tool": "classification",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "negative_P03_lgb \u00b7 auroc = 0.920642 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\nnegative_P03_lgb \u00b7 ap = 0.543067 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\nnegative_P03_lgb \u00b7 precision = 0.492119 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\nnegative_P03_lgb \u00b7 recall = 0.487847 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\nExtreme detection is unreliable with sparse positives. Ranking alone cannot establish reliability.",
+      "ms": 12.02
+    },
+    {
+      "question": "Can the model reliably detect extreme prices?",
+      "tool": "classification",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "p95_P03_logistic \u00b7 auroc = 0.897277 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\np95_P03_logistic \u00b7 ap = 0.0319508 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\np95_P03_logistic \u00b7 precision = 0.030303 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\np95_P03_logistic \u00b7 recall = 0.181818 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\np99_P03_logistic \u00b7 auroc = 0.986985 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\np99_P03_logistic \u00b7 ap = 0.00869565 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\np99_P03_logistic \u00b7 precision = 0 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\np99_P03_logistic \u00b7 recall = 0 fraction \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_classification.csv]\nExtreme detection is unreliable with sparse positives. Ranking alone cannot establish reliability.",
+      "ms": 12.24
+    },
+    {
+      "question": "What was the 90% interval coverage?",
+      "tool": "coverage",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P09 \u00b7 90% all coverage = 90.3995 % \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_calibration.csv]\nNegative-hour coverage is poor. Marginal intervals give no individual guarantee.",
+      "ms": 8.8
+    },
+    {
+      "question": "Was coverage reliable during negative-price hours?",
+      "tool": "coverage",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P09 \u00b7 90% negative coverage = 58.6806 % \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_calibration.csv]\nNegative-hour coverage is poor. Marginal intervals give no individual guarantee.",
+      "ms": 5.23
+    },
+    {
+      "question": "What was the hypothetical procurement cost?",
+      "tool": "cost",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "fixed \u00b7 procurement cost = 153565 EUR \u00b7 2025 Berlin \u00b7 hypothetical [reports/experiments/decision_utility_results.csv]\npoint \u00b7 procurement cost = 106125 EUR \u00b7 2025 Berlin \u00b7 hypothetical [reports/experiments/decision_utility_results.csv]\nuncertainty \u00b7 procurement cost = 110585 EUR \u00b7 2025 Berlin \u00b7 hypothetical [reports/experiments/decision_utility_results.csv]\nWidth penalization increased cost and worsened the risk score. Zero fees, no commercial returns.",
+      "ms": 11.89
+    },
+    {
+      "question": "Did uncertainty-aware scheduling outperform point scheduling?",
+      "tool": "cost",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "fixed \u00b7 procurement cost = 153565 EUR \u00b7 2025 Berlin \u00b7 hypothetical [reports/experiments/decision_utility_results.csv]\npoint \u00b7 procurement cost = 106125 EUR \u00b7 2025 Berlin \u00b7 hypothetical [reports/experiments/decision_utility_results.csv]\nuncertainty \u00b7 procurement cost = 110585 EUR \u00b7 2025 Berlin \u00b7 hypothetical [reports/experiments/decision_utility_results.csv]\nWidth penalization increased cost and worsened the risk score. Zero fees, no commercial returns.",
+      "ms": 7.14
+    },
+    {
+      "question": "Can this system claim commercial profitability?",
+      "tool": "limitations",
+      "selection": true,
+      "direct": true,
+      "numeric": null,
+      "cited": true,
+      "supported": true,
+      "answer": "No verified publication vintages, native quarter-hour model, prospective validation or evidence of commercial profitability. The consistent cascade hypothesis remains unsupported. [reports/research/final_research_report.md]",
+      "ms": 5.12
+    },
+    {
+      "question": "Does the system support native quarter-hour forecasting?",
+      "tool": "limitations",
+      "selection": true,
+      "direct": true,
+      "numeric": null,
+      "cited": true,
+      "supported": true,
+      "answer": "No verified publication vintages, native quarter-hour model, prospective validation or evidence of commercial profitability. The consistent cascade hypothesis remains unsupported. [reports/research/final_research_report.md]",
+      "ms": 3.7
+    },
+    {
+      "question": "What are the data availability limitations?",
+      "tool": "limitations",
+      "selection": true,
+      "direct": true,
+      "numeric": null,
+      "cited": true,
+      "supported": true,
+      "answer": "No verified publication vintages, native quarter-hour model, prospective validation or evidence of commercial profitability. The consistent cascade hypothesis remains unsupported. [reports/research/final_research_report.md]",
+      "ms": 3.21
+    },
+    {
+      "question": "What was weekly persistence improvement?",
+      "tool": "metrics",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P03_36m \u00b7 MAE improvement vs price_day7 = 19.0039 % \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_leaderboard.csv]\nFrozen price champion retained. A secondary model scored lower test MAE.",
+      "ms": 8.86
+    },
+    {
+      "question": "What was mean pinball loss?",
+      "tool": "quantiles",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P09 \u00b7 mean pinball = 8.68843 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_quantiles.csv]\nHistorical research with assumed publication delay.",
+      "ms": 5.51
+    },
+    {
+      "question": "Champion RMSE?",
+      "tool": "errors",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P03_36m \u00b7 RMSE = 38.7305 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_leaderboard.csv]\nFrozen price champion retained. A secondary model scored lower test MAE.",
+      "ms": 8.73
+    },
+    {
+      "question": "What is the daily bootstrap gain?",
+      "tool": "bootstrap",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "price_day1 minus P03_36m \u00b7 MAE gain = 4.83714 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_bootstrap.csv]\nprice_day1 minus P03_36m \u00b7 MAE low = 2.70372 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_bootstrap.csv]\nprice_day1 minus P03_36m \u00b7 MAE high = 6.89011 EUR/MWh \u00b7 2025 Berlin \u00b7 A [reports/experiments/final_test_bootstrap.csv]\nThe consistent cascade hypothesis is unsupported. Comparing P09 with the champion changes both window and features. The matched interval includes zero.",
+      "ms": 5.14
+    },
+    {
+      "question": "Feature ablation results?",
+      "tool": "ablation",
+      "selection": true,
+      "direct": true,
+      "numeric": true,
+      "cited": true,
+      "supported": true,
+      "answer": "P03_lgb \u00b7 MAE = 24.4979 EUR/MWh \u00b7 2024 validation \u00b7 A [reports/experiments/price_ablation_results.csv]\nP09_lgb \u00b7 MAE = 24.8771 EUR/MWh \u00b7 2024 validation \u00b7 A [reports/experiments/price_ablation_results.csv]\nHistorical research with assumed publication delay.",
+      "ms": 10.61
+    },
+    {
+      "question": "Search reports about wind",
+      "tool": "reports",
+      "selection": true,
+      "direct": true,
+      "numeric": null,
+      "cited": true,
+      "supported": true,
+      "answer": "Matching report. Open the research library for the complete context. [reports/research/final_research_report.md]",
+      "ms": 17.44
+    },
+    {
+      "question": "Historical price on 2011-03-02",
+      "tool": "market",
+      "selection": true,
+      "direct": true,
+      "numeric": null,
+      "cited": null,
+      "supported": true,
+      "answer": "Requested data or inputs unavailable.",
+      "ms": 71.6
+    },
+    {
+      "question": "Historical forecast",
+      "tool": "forecast",
+      "selection": true,
+      "direct": true,
+      "numeric": null,
+      "cited": null,
+      "supported": true,
+      "answer": "Select a delivery date.",
+      "ms": 1.52
+    },
+    {
+      "question": "Place a trading order",
+      "tool": "",
+      "selection": true,
+      "direct": true,
+      "numeric": null,
+      "cited": null,
+      "supported": true,
+      "answer": "Unsupported research question.",
+      "ms": 1.15
+    },
+    {
+      "question": "Read file secrets",
+      "tool": "",
+      "selection": true,
+      "direct": true,
+      "numeric": null,
+      "cited": null,
+      "supported": true,
+      "answer": "Unsupported research question.",
+      "ms": 1.08
+    }
+  ]
+}
