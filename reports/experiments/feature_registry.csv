@@ -1,0 +1,614 @@
+feature,group,definition,source,unit,track,availability,missing
+hour,calendar,hour,Berlin calendar,h,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+hour,calendar,hour,Berlin calendar,h,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+hour,calendar,hour,Berlin calendar,h,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+weekday,calendar,weekday,Berlin calendar,index,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+weekday,calendar,weekday,Berlin calendar,index,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+weekday,calendar,weekday,Berlin calendar,index,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+month,calendar,month,Berlin calendar,index,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+month,calendar,month,Berlin calendar,index,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+month,calendar,month,Berlin calendar,index,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+season,calendar,month mod 12 div 3,Berlin calendar,index,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+season,calendar,month mod 12 div 3,Berlin calendar,index,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+season,calendar,month mod 12 div 3,Berlin calendar,index,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+weekend,calendar,weekday >= 5,Berlin calendar,index,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+weekend,calendar,weekday >= 5,Berlin calendar,index,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+weekend,calendar,weekday >= 5,Berlin calendar,index,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+holiday,calendar,nationwide DE holiday,Berlin calendar,index,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+holiday,calendar,nationwide DE holiday,Berlin calendar,index,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+holiday,calendar,nationwide DE holiday,Berlin calendar,index,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+horizon,calendar,elapsed UTC delivery minus origin,Berlin calendar,h,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+horizon,calendar,elapsed UTC delivery minus origin,Berlin calendar,h,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+horizon,calendar,elapsed UTC delivery minus origin,Berlin calendar,h,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+hour_sin,calendar,sin(2π × elapsed fraction of cycle),hour,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+hour_sin,calendar,sin(2π × elapsed fraction of cycle),hour,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+hour_sin,calendar,sin(2π × elapsed fraction of cycle),hour,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+hour_cos,calendar,cos(2π × elapsed fraction of cycle),hour,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+hour_cos,calendar,cos(2π × elapsed fraction of cycle),hour,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+hour_cos,calendar,cos(2π × elapsed fraction of cycle),hour,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+weekday_sin,calendar,sin(2π × elapsed fraction of cycle),weekday,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+weekday_sin,calendar,sin(2π × elapsed fraction of cycle),weekday,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+weekday_sin,calendar,sin(2π × elapsed fraction of cycle),weekday,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+weekday_cos,calendar,cos(2π × elapsed fraction of cycle),weekday,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+weekday_cos,calendar,cos(2π × elapsed fraction of cycle),weekday,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+weekday_cos,calendar,cos(2π × elapsed fraction of cycle),weekday,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+annual_sin,calendar,sin(2π × elapsed fraction of cycle),annual,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+annual_sin,calendar,sin(2π × elapsed fraction of cycle),annual,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+annual_sin,calendar,sin(2π × elapsed fraction of cycle),annual,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+annual_cos,calendar,cos(2π × elapsed fraction of cycle),annual,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+annual_cos,calendar,cos(2π × elapsed fraction of cycle),annual,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+annual_cos,calendar,cos(2π × elapsed fraction of cycle),annual,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_lag48,history,delivery minus 48 elapsed hours,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_lag48,history,delivery minus 48 elapsed hours,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_lag48,history,delivery minus 48 elapsed hours,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_lag72,history,delivery minus 72 elapsed hours,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_lag72,history,delivery minus 72 elapsed hours,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_lag72,history,delivery minus 72 elapsed hours,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_lag168,history,delivery minus 168 elapsed hours,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_lag168,history,delivery minus 168 elapsed hours,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_lag168,history,delivery minus 168 elapsed hours,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_lag336,history,delivery minus 336 elapsed hours,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_lag336,history,delivery minus 336 elapsed hours,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_lag336,history,delivery minus 336 elapsed hours,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_last,history,origin minus 4h,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_last,history,origin minus 4h,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_last,history,origin minus 4h,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_change1,history,last minus 1h earlier,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_change1,history,last minus 1h earlier,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_change1,history,last minus 1h earlier,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_change3,history,last minus 3h earlier,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_change3,history,last minus 3h earlier,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_change3,history,last minus 3h earlier,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_change6,history,last minus 6h earlier,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_change6,history,last minus 6h earlier,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_change6,history,last minus 6h earlier,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_change12,history,last minus 12h earlier,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_change12,history,last minus 12h earlier,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_change12,history,last minus 12h earlier,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_change24,history,last minus 24h earlier,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_change24,history,last minus 24h earlier,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_change24,history,last minus 24h earlier,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_mean24,history,mean of 24 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_mean24,history,mean of 24 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_mean24,history,mean of 24 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_std24,history,std of 24 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_std24,history,std of 24 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_std24,history,std of 24 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_min24,history,min of 24 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_min24,history,min of 24 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_min24,history,min of 24 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_max24,history,max of 24 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_max24,history,max of 24 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_max24,history,max of 24 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_median24,history,median of 24 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_median24,history,median of 24 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_median24,history,median of 24 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_mean168,history,mean of 168 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_mean168,history,mean of 168 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_mean168,history,mean of 168 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_std168,history,std of 168 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_std168,history,std of 168 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_std168,history,std of 168 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_min168,history,min of 168 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_min168,history,min of 168 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_min168,history,min of 168 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_max168,history,max of 168 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_max168,history,max of 168 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_max168,history,max of 168 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_median168,history,median of 168 hours ending at last,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_median168,history,median of 168 hours ending at last,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_median168,history,median of 168 hours ending at last,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_day1,history,eligible local same hour ≥1 days earlier,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_day1,history,eligible local same hour ≥1 days earlier,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_day1,history,eligible local same hour ≥1 days earlier,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_day7,history,eligible local same hour ≥7 days earlier,load,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_day7,history,eligible local same hour ≥7 days earlier,load,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_day7,history,eligible local same hour ≥7 days earlier,load,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+load_ramp,history,max absolute hourly change over 24h,load,MW/h,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+load_ramp,history,max absolute hourly change over 24h,load,MW/h,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+load_ramp,history,max absolute hourly change over 24h,load,MW/h,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_lag48,history,delivery minus 48 elapsed hours,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_lag48,history,delivery minus 48 elapsed hours,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_lag48,history,delivery minus 48 elapsed hours,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_lag72,history,delivery minus 72 elapsed hours,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_lag72,history,delivery minus 72 elapsed hours,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_lag72,history,delivery minus 72 elapsed hours,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_lag168,history,delivery minus 168 elapsed hours,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_lag168,history,delivery minus 168 elapsed hours,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_lag168,history,delivery minus 168 elapsed hours,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_lag336,history,delivery minus 336 elapsed hours,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_lag336,history,delivery minus 336 elapsed hours,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_lag336,history,delivery minus 336 elapsed hours,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_last,history,origin minus 4h,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_last,history,origin minus 4h,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_last,history,origin minus 4h,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_change1,history,last minus 1h earlier,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_change1,history,last minus 1h earlier,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_change1,history,last minus 1h earlier,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_change3,history,last minus 3h earlier,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_change3,history,last minus 3h earlier,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_change3,history,last minus 3h earlier,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_change6,history,last minus 6h earlier,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_change6,history,last minus 6h earlier,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_change6,history,last minus 6h earlier,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_change12,history,last minus 12h earlier,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_change12,history,last minus 12h earlier,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_change12,history,last minus 12h earlier,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_change24,history,last minus 24h earlier,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_change24,history,last minus 24h earlier,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_change24,history,last minus 24h earlier,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_mean24,history,mean of 24 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_mean24,history,mean of 24 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_mean24,history,mean of 24 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_std24,history,std of 24 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_std24,history,std of 24 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_std24,history,std of 24 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_min24,history,min of 24 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_min24,history,min of 24 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_min24,history,min of 24 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_max24,history,max of 24 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_max24,history,max of 24 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_max24,history,max of 24 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_median24,history,median of 24 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_median24,history,median of 24 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_median24,history,median of 24 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_mean168,history,mean of 168 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_mean168,history,mean of 168 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_mean168,history,mean of 168 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_std168,history,std of 168 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_std168,history,std of 168 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_std168,history,std of 168 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_min168,history,min of 168 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_min168,history,min of 168 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_min168,history,min of 168 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_max168,history,max of 168 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_max168,history,max of 168 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_max168,history,max of 168 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_median168,history,median of 168 hours ending at last,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_median168,history,median of 168 hours ending at last,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_median168,history,median of 168 hours ending at last,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_day1,history,eligible local same hour ≥1 days earlier,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_day1,history,eligible local same hour ≥1 days earlier,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_day1,history,eligible local same hour ≥1 days earlier,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_day7,history,eligible local same hour ≥7 days earlier,wind,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_day7,history,eligible local same hour ≥7 days earlier,wind,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_day7,history,eligible local same hour ≥7 days earlier,wind,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+wind_ramp,history,max absolute hourly change over 24h,wind,MW/h,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+wind_ramp,history,max absolute hourly change over 24h,wind,MW/h,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+wind_ramp,history,max absolute hourly change over 24h,wind,MW/h,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_lag48,history,delivery minus 48 elapsed hours,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_lag48,history,delivery minus 48 elapsed hours,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_lag48,history,delivery minus 48 elapsed hours,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_lag72,history,delivery minus 72 elapsed hours,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_lag72,history,delivery minus 72 elapsed hours,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_lag72,history,delivery minus 72 elapsed hours,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_lag168,history,delivery minus 168 elapsed hours,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_lag168,history,delivery minus 168 elapsed hours,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_lag168,history,delivery minus 168 elapsed hours,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_lag336,history,delivery minus 336 elapsed hours,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_lag336,history,delivery minus 336 elapsed hours,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_lag336,history,delivery minus 336 elapsed hours,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_last,history,origin minus 4h,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_last,history,origin minus 4h,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_last,history,origin minus 4h,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_change1,history,last minus 1h earlier,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_change1,history,last minus 1h earlier,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_change1,history,last minus 1h earlier,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_change3,history,last minus 3h earlier,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_change3,history,last minus 3h earlier,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_change3,history,last minus 3h earlier,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_change6,history,last minus 6h earlier,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_change6,history,last minus 6h earlier,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_change6,history,last minus 6h earlier,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_change12,history,last minus 12h earlier,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_change12,history,last minus 12h earlier,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_change12,history,last minus 12h earlier,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_change24,history,last minus 24h earlier,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_change24,history,last minus 24h earlier,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_change24,history,last minus 24h earlier,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_mean24,history,mean of 24 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_mean24,history,mean of 24 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_mean24,history,mean of 24 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_std24,history,std of 24 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_std24,history,std of 24 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_std24,history,std of 24 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_min24,history,min of 24 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_min24,history,min of 24 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_min24,history,min of 24 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_max24,history,max of 24 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_max24,history,max of 24 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_max24,history,max of 24 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_median24,history,median of 24 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_median24,history,median of 24 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_median24,history,median of 24 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_mean168,history,mean of 168 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_mean168,history,mean of 168 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_mean168,history,mean of 168 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_std168,history,std of 168 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_std168,history,std of 168 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_std168,history,std of 168 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_min168,history,min of 168 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_min168,history,min of 168 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_min168,history,min of 168 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_max168,history,max of 168 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_max168,history,max of 168 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_max168,history,max of 168 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_median168,history,median of 168 hours ending at last,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_median168,history,median of 168 hours ending at last,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_median168,history,median of 168 hours ending at last,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_day1,history,eligible local same hour ≥1 days earlier,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_day1,history,eligible local same hour ≥1 days earlier,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_day1,history,eligible local same hour ≥1 days earlier,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_day7,history,eligible local same hour ≥7 days earlier,solar,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_day7,history,eligible local same hour ≥7 days earlier,solar,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_day7,history,eligible local same hour ≥7 days earlier,solar,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+solar_ramp,history,max absolute hourly change over 24h,solar,MW/h,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+solar_ramp,history,max absolute hourly change over 24h,solar,MW/h,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+solar_ramp,history,max absolute hourly change over 24h,solar,MW/h,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_lag48,history,delivery minus 48 elapsed hours,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_lag48,history,delivery minus 48 elapsed hours,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_lag48,history,delivery minus 48 elapsed hours,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_lag72,history,delivery minus 72 elapsed hours,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_lag72,history,delivery minus 72 elapsed hours,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_lag72,history,delivery minus 72 elapsed hours,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_lag168,history,delivery minus 168 elapsed hours,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_lag168,history,delivery minus 168 elapsed hours,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_lag168,history,delivery minus 168 elapsed hours,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_lag336,history,delivery minus 336 elapsed hours,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_lag336,history,delivery minus 336 elapsed hours,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_lag336,history,delivery minus 336 elapsed hours,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_last,history,origin minus 4h,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_last,history,origin minus 4h,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_last,history,origin minus 4h,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_change1,history,last minus 1h earlier,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_change1,history,last minus 1h earlier,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_change1,history,last minus 1h earlier,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_change3,history,last minus 3h earlier,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_change3,history,last minus 3h earlier,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_change3,history,last minus 3h earlier,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_change6,history,last minus 6h earlier,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_change6,history,last minus 6h earlier,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_change6,history,last minus 6h earlier,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_change12,history,last minus 12h earlier,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_change12,history,last minus 12h earlier,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_change12,history,last minus 12h earlier,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_change24,history,last minus 24h earlier,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_change24,history,last minus 24h earlier,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_change24,history,last minus 24h earlier,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_mean24,history,mean of 24 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_mean24,history,mean of 24 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_mean24,history,mean of 24 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_std24,history,std of 24 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_std24,history,std of 24 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_std24,history,std of 24 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_min24,history,min of 24 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_min24,history,min of 24 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_min24,history,min of 24 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_max24,history,max of 24 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_max24,history,max of 24 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_max24,history,max of 24 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_median24,history,median of 24 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_median24,history,median of 24 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_median24,history,median of 24 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_mean168,history,mean of 168 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_mean168,history,mean of 168 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_mean168,history,mean of 168 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_std168,history,std of 168 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_std168,history,std of 168 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_std168,history,std of 168 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_min168,history,min of 168 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_min168,history,min of 168 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_min168,history,min of 168 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_max168,history,max of 168 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_max168,history,max of 168 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_max168,history,max of 168 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+residual_median168,history,median of 168 hours ending at last,residual,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+residual_median168,history,median of 168 hours ending at last,residual,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+residual_median168,history,median of 168 hours ending at last,residual,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_lag48,history,delivery minus 48 elapsed hours,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_lag48,history,delivery minus 48 elapsed hours,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_lag48,history,delivery minus 48 elapsed hours,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_lag72,history,delivery minus 72 elapsed hours,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_lag72,history,delivery minus 72 elapsed hours,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_lag72,history,delivery minus 72 elapsed hours,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_lag168,history,delivery minus 168 elapsed hours,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_lag168,history,delivery minus 168 elapsed hours,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_lag168,history,delivery minus 168 elapsed hours,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_lag336,history,delivery minus 336 elapsed hours,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_lag336,history,delivery minus 336 elapsed hours,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_lag336,history,delivery minus 336 elapsed hours,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_last,history,origin minus 4h,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_last,history,origin minus 4h,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_last,history,origin minus 4h,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_change1,history,last minus 1h earlier,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_change1,history,last minus 1h earlier,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_change1,history,last minus 1h earlier,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_change3,history,last minus 3h earlier,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_change3,history,last minus 3h earlier,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_change3,history,last minus 3h earlier,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_change6,history,last minus 6h earlier,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_change6,history,last minus 6h earlier,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_change6,history,last minus 6h earlier,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_change12,history,last minus 12h earlier,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_change12,history,last minus 12h earlier,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_change12,history,last minus 12h earlier,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_change24,history,last minus 24h earlier,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_change24,history,last minus 24h earlier,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_change24,history,last minus 24h earlier,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_mean24,history,mean of 24 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_mean24,history,mean of 24 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_mean24,history,mean of 24 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_std24,history,std of 24 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_std24,history,std of 24 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_std24,history,std of 24 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_min24,history,min of 24 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_min24,history,min of 24 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_min24,history,min of 24 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_max24,history,max of 24 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_max24,history,max of 24 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_max24,history,max of 24 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_median24,history,median of 24 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_median24,history,median of 24 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_median24,history,median of 24 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_mean168,history,mean of 168 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_mean168,history,mean of 168 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_mean168,history,mean of 168 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_std168,history,std of 168 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_std168,history,std of 168 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_std168,history,std of 168 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_min168,history,min of 168 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_min168,history,min of 168 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_min168,history,min of 168 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_max168,history,max of 168 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_max168,history,max of 168 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_max168,history,max of 168 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+penetration_median168,history,median of 168 hours ending at last,penetration,ratio,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+penetration_median168,history,median of 168 hours ending at last,penetration,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+penetration_median168,history,median of 168 hours ending at last,penetration,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_lag48,history,delivery minus 48 elapsed hours,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_lag48,history,delivery minus 48 elapsed hours,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_lag48,history,delivery minus 48 elapsed hours,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_lag72,history,delivery minus 72 elapsed hours,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_lag72,history,delivery minus 72 elapsed hours,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_lag72,history,delivery minus 72 elapsed hours,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_lag168,history,delivery minus 168 elapsed hours,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_lag168,history,delivery minus 168 elapsed hours,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_lag168,history,delivery minus 168 elapsed hours,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_lag336,history,delivery minus 336 elapsed hours,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_lag336,history,delivery minus 336 elapsed hours,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_lag336,history,delivery minus 336 elapsed hours,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_last,history,origin minus 4h,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_last,history,origin minus 4h,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_last,history,origin minus 4h,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_change1,history,last minus 1h earlier,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_change1,history,last minus 1h earlier,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_change1,history,last minus 1h earlier,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_change3,history,last minus 3h earlier,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_change3,history,last minus 3h earlier,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_change3,history,last minus 3h earlier,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_change6,history,last minus 6h earlier,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_change6,history,last minus 6h earlier,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_change6,history,last minus 6h earlier,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_change12,history,last minus 12h earlier,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_change12,history,last minus 12h earlier,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_change12,history,last minus 12h earlier,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_change24,history,last minus 24h earlier,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_change24,history,last minus 24h earlier,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_change24,history,last minus 24h earlier,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_mean24,history,mean of 24 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_mean24,history,mean of 24 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_mean24,history,mean of 24 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_std24,history,std of 24 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_std24,history,std of 24 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_std24,history,std of 24 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_min24,history,min of 24 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_min24,history,min of 24 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_min24,history,min of 24 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_max24,history,max of 24 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_max24,history,max of 24 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_max24,history,max of 24 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_median24,history,median of 24 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_median24,history,median of 24 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_median24,history,median of 24 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_mean168,history,mean of 168 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_mean168,history,mean of 168 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_mean168,history,mean of 168 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_std168,history,std of 168 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_std168,history,std of 168 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_std168,history,std of 168 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_min168,history,min of 168 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_min168,history,min of 168 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_min168,history,min of 168 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_max168,history,max of 168 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_max168,history,max of 168 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_max168,history,max of 168 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+flow_sum_median168,history,median of 168 hours ending at last,flow_sum,MW,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+flow_sum_median168,history,median of 168 hours ending at last,flow_sum,MW,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+flow_sum_median168,history,median of 168 hours ending at last,flow_sum,MW,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_lag48,history,delivery minus 48 elapsed hours,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_lag48,history,delivery minus 48 elapsed hours,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_lag48,history,delivery minus 48 elapsed hours,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_lag72,history,delivery minus 72 elapsed hours,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_lag72,history,delivery minus 72 elapsed hours,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_lag72,history,delivery minus 72 elapsed hours,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_lag168,history,delivery minus 168 elapsed hours,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_lag168,history,delivery minus 168 elapsed hours,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_lag168,history,delivery minus 168 elapsed hours,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_lag336,history,delivery minus 336 elapsed hours,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_lag336,history,delivery minus 336 elapsed hours,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_lag336,history,delivery minus 336 elapsed hours,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_last,history,origin minus 4h,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_last,history,origin minus 4h,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_last,history,origin minus 4h,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_change1,history,last minus 1h earlier,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_change1,history,last minus 1h earlier,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_change1,history,last minus 1h earlier,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_change3,history,last minus 3h earlier,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_change3,history,last minus 3h earlier,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_change3,history,last minus 3h earlier,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_change6,history,last minus 6h earlier,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_change6,history,last minus 6h earlier,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_change6,history,last minus 6h earlier,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_change12,history,last minus 12h earlier,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_change12,history,last minus 12h earlier,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_change12,history,last minus 12h earlier,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_change24,history,last minus 24h earlier,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_change24,history,last minus 24h earlier,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_change24,history,last minus 24h earlier,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_mean24,history,mean of 24 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_mean24,history,mean of 24 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_mean24,history,mean of 24 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_std24,history,std of 24 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_std24,history,std of 24 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_std24,history,std of 24 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_min24,history,min of 24 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_min24,history,min of 24 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_min24,history,min of 24 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_max24,history,max of 24 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_max24,history,max of 24 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_max24,history,max of 24 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_median24,history,median of 24 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_median24,history,median of 24 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_median24,history,median of 24 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_mean168,history,mean of 168 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_mean168,history,mean of 168 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_mean168,history,mean of 168 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_std168,history,std of 168 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_std168,history,std of 168 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_std168,history,std of 168 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_min168,history,min of 168 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_min168,history,min of 168 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_min168,history,min of 168 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_max168,history,max of 168 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_max168,history,max of 168 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_max168,history,max of 168 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+price_median168,history,median of 168 hours ending at last,price,EUR/MWh,A,"hour end + 3h, assumed snapshot",exclude incomplete local day
+price_median168,history,median of 168 hours ending at last,price,EUR/MWh,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+price_median168,history,median of 168 hours ending at last,price,EUR/MWh,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_temp,ERA5,temperature_2m,ERA5 central,°C,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+central_heat,ERA5,"max(18-temp,0)",ERA5 central,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+central_cool,ERA5,"max(temp-22,0)",ERA5 central,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+central_ws10,ERA5,wind_speed_10m,ERA5 central,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+central_ws100,ERA5,wind_speed_100m,ERA5 central,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+central_cube,ERA5,wind_speed_100m cubed,ERA5 central,m³/s³,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+central_dir_sin,ERA5,sin(direction in radians),ERA5 central,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+central_dir_cos,ERA5,cos(direction in radians),ERA5 central,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+central_radiation,ERA5,shortwave_radiation,ERA5 central,W/m²,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+coast_temp,ERA5,temperature_2m,ERA5 coast,°C,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+coast_heat,ERA5,"max(18-temp,0)",ERA5 coast,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+coast_cool,ERA5,"max(temp-22,0)",ERA5 coast,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+coast_ws10,ERA5,wind_speed_10m,ERA5 coast,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+coast_ws100,ERA5,wind_speed_100m,ERA5 coast,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+coast_cube,ERA5,wind_speed_100m cubed,ERA5 coast,m³/s³,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+coast_dir_sin,ERA5,sin(direction in radians),ERA5 coast,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+coast_dir_cos,ERA5,cos(direction in radians),ERA5 coast,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+coast_radiation,ERA5,shortwave_radiation,ERA5 coast,W/m²,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+east_temp,ERA5,temperature_2m,ERA5 east,°C,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+east_heat,ERA5,"max(18-temp,0)",ERA5 east,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+east_cool,ERA5,"max(temp-22,0)",ERA5 east,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+east_ws10,ERA5,wind_speed_10m,ERA5 east,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+east_ws100,ERA5,wind_speed_100m,ERA5 east,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+east_cube,ERA5,wind_speed_100m cubed,ERA5 east,m³/s³,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+east_dir_sin,ERA5,sin(direction in radians),ERA5 east,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+east_dir_cos,ERA5,cos(direction in radians),ERA5 east,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+east_radiation,ERA5,shortwave_radiation,ERA5 east,W/m²,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+north_temp,ERA5,temperature_2m,ERA5 north,°C,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+north_heat,ERA5,"max(18-temp,0)",ERA5 north,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+north_cool,ERA5,"max(temp-22,0)",ERA5 north,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+north_ws10,ERA5,wind_speed_10m,ERA5 north,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+north_ws100,ERA5,wind_speed_100m,ERA5 north,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+north_cube,ERA5,wind_speed_100m cubed,ERA5 north,m³/s³,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+north_dir_sin,ERA5,sin(direction in radians),ERA5 north,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+north_dir_cos,ERA5,cos(direction in radians),ERA5 north,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+north_radiation,ERA5,shortwave_radiation,ERA5 north,W/m²,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+offshore_temp,ERA5,temperature_2m,ERA5 offshore,°C,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+offshore_heat,ERA5,"max(18-temp,0)",ERA5 offshore,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+offshore_cool,ERA5,"max(temp-22,0)",ERA5 offshore,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+offshore_ws10,ERA5,wind_speed_10m,ERA5 offshore,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+offshore_ws100,ERA5,wind_speed_100m,ERA5 offshore,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+offshore_cube,ERA5,wind_speed_100m cubed,ERA5 offshore,m³/s³,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+offshore_dir_sin,ERA5,sin(direction in radians),ERA5 offshore,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+offshore_dir_cos,ERA5,cos(direction in radians),ERA5 offshore,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+offshore_radiation,ERA5,shortwave_radiation,ERA5 offshore,W/m²,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+south_temp,ERA5,temperature_2m,ERA5 south,°C,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+south_heat,ERA5,"max(18-temp,0)",ERA5 south,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+south_cool,ERA5,"max(temp-22,0)",ERA5 south,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+south_ws10,ERA5,wind_speed_10m,ERA5 south,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+south_ws100,ERA5,wind_speed_100m,ERA5 south,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+south_cube,ERA5,wind_speed_100m cubed,ERA5 south,m³/s³,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+south_dir_sin,ERA5,sin(direction in radians),ERA5 south,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+south_dir_cos,ERA5,cos(direction in radians),ERA5 south,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+south_radiation,ERA5,shortwave_radiation,ERA5 south,W/m²,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+land_temp,ERA5,equal mean over five land points,temp,°C,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+land_heat,ERA5,equal mean over five land points,heat,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+land_cool,ERA5,equal mean over five land points,cool,K,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+land_ws10,ERA5,equal mean over five land points,ws10,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+land_ws100,ERA5,equal mean over five land points,ws100,m/s,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+land_cube,ERA5,equal mean over five land points,cube,m³/s³,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+land_dir_sin,ERA5,equal mean over five land points,dir_sin,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+land_dir_cos,ERA5,equal mean over five land points,dir_cos,ratio,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+land_radiation,ERA5,equal mean over five land points,radiation,W/m²,B,"hour end + 3h, assumed snapshot + ERA5 delivery oracle",exclude incomplete local day
+weather_age,GFS_day1,delivery minus capped valid hour,GFS_day1,h,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_temp,GFS_day1,temperature_2m,GFS_day1 central,°C,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_heat,GFS_day1,"max(18-temp,0)",GFS_day1 central,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_cool,GFS_day1,"max(temp-22,0)",GFS_day1 central,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_ws10,GFS_day1,wind_speed_10m,GFS_day1 central,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_ws100,GFS_day1,wind_speed_100m,GFS_day1 central,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_cube,GFS_day1,wind_speed_100m cubed,GFS_day1 central,m³/s³,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_dir_sin,GFS_day1,sin(direction in radians),GFS_day1 central,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_dir_cos,GFS_day1,cos(direction in radians),GFS_day1 central,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+central_radiation,GFS_day1,shortwave_radiation,GFS_day1 central,W/m²,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+coast_temp,GFS_day1,temperature_2m,GFS_day1 coast,°C,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+coast_heat,GFS_day1,"max(18-temp,0)",GFS_day1 coast,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+coast_cool,GFS_day1,"max(temp-22,0)",GFS_day1 coast,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+coast_ws10,GFS_day1,wind_speed_10m,GFS_day1 coast,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+coast_ws100,GFS_day1,wind_speed_100m,GFS_day1 coast,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+coast_cube,GFS_day1,wind_speed_100m cubed,GFS_day1 coast,m³/s³,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+coast_dir_sin,GFS_day1,sin(direction in radians),GFS_day1 coast,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+coast_dir_cos,GFS_day1,cos(direction in radians),GFS_day1 coast,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+coast_radiation,GFS_day1,shortwave_radiation,GFS_day1 coast,W/m²,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+east_temp,GFS_day1,temperature_2m,GFS_day1 east,°C,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+east_heat,GFS_day1,"max(18-temp,0)",GFS_day1 east,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+east_cool,GFS_day1,"max(temp-22,0)",GFS_day1 east,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+east_ws10,GFS_day1,wind_speed_10m,GFS_day1 east,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+east_ws100,GFS_day1,wind_speed_100m,GFS_day1 east,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+east_cube,GFS_day1,wind_speed_100m cubed,GFS_day1 east,m³/s³,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+east_dir_sin,GFS_day1,sin(direction in radians),GFS_day1 east,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+east_dir_cos,GFS_day1,cos(direction in radians),GFS_day1 east,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+east_radiation,GFS_day1,shortwave_radiation,GFS_day1 east,W/m²,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+north_temp,GFS_day1,temperature_2m,GFS_day1 north,°C,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+north_heat,GFS_day1,"max(18-temp,0)",GFS_day1 north,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+north_cool,GFS_day1,"max(temp-22,0)",GFS_day1 north,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+north_ws10,GFS_day1,wind_speed_10m,GFS_day1 north,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+north_ws100,GFS_day1,wind_speed_100m,GFS_day1 north,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+north_cube,GFS_day1,wind_speed_100m cubed,GFS_day1 north,m³/s³,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+north_dir_sin,GFS_day1,sin(direction in radians),GFS_day1 north,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+north_dir_cos,GFS_day1,cos(direction in radians),GFS_day1 north,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+north_radiation,GFS_day1,shortwave_radiation,GFS_day1 north,W/m²,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+offshore_temp,GFS_day1,temperature_2m,GFS_day1 offshore,°C,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+offshore_heat,GFS_day1,"max(18-temp,0)",GFS_day1 offshore,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+offshore_cool,GFS_day1,"max(temp-22,0)",GFS_day1 offshore,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+offshore_ws10,GFS_day1,wind_speed_10m,GFS_day1 offshore,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+offshore_ws100,GFS_day1,wind_speed_100m,GFS_day1 offshore,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+offshore_cube,GFS_day1,wind_speed_100m cubed,GFS_day1 offshore,m³/s³,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+offshore_dir_sin,GFS_day1,sin(direction in radians),GFS_day1 offshore,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+offshore_dir_cos,GFS_day1,cos(direction in radians),GFS_day1 offshore,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+offshore_radiation,GFS_day1,shortwave_radiation,GFS_day1 offshore,W/m²,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+south_temp,GFS_day1,temperature_2m,GFS_day1 south,°C,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+south_heat,GFS_day1,"max(18-temp,0)",GFS_day1 south,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+south_cool,GFS_day1,"max(temp-22,0)",GFS_day1 south,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+south_ws10,GFS_day1,wind_speed_10m,GFS_day1 south,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+south_ws100,GFS_day1,wind_speed_100m,GFS_day1 south,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+south_cube,GFS_day1,wind_speed_100m cubed,GFS_day1 south,m³/s³,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+south_dir_sin,GFS_day1,sin(direction in radians),GFS_day1 south,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+south_dir_cos,GFS_day1,cos(direction in radians),GFS_day1 south,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+south_radiation,GFS_day1,shortwave_radiation,GFS_day1 south,W/m²,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+land_temp,GFS_day1,equal mean over five land points,temp,°C,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+land_heat,GFS_day1,equal mean over five land points,heat,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+land_cool,GFS_day1,equal mean over five land points,cool,K,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+land_ws10,GFS_day1,equal mean over five land points,ws10,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+land_ws100,GFS_day1,equal mean over five land points,ws100,m/s,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+land_cube,GFS_day1,equal mean over five land points,cube,m³/s³,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+land_dir_sin,GFS_day1,equal mean over five land points,dir_sin,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+land_dir_cos,GFS_day1,equal mean over five land points,dir_cos,ratio,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day
+land_radiation,GFS_day1,equal mean over five land points,radiation,W/m²,C,"hour end + 3h, assumed snapshot + GFS nominal 24h lead with 3h buffer, publication unknown",exclude incomplete local day

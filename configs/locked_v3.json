@@ -1,0 +1,160 @@
+{
+  "timestamp": "2026-12-14T21:30:20.074799+00:00",
+  "protocol": "55d57a812a81cc557f410d000e9d493b3578101a451050c8c624d206939fd4a0",
+  "phase3": "ca06488",
+  "inputs": {
+    "A_load.parquet": "d77e014e937481025309ed0c66a5dd9c78dbc5397fae287ef1e371e51a7545c4",
+    "A_wind.parquet": "a8fe8aa100c74da6af831e526cf3c3712177608de27930c75d163efcb0b50154",
+    "A_solar.parquet": "38dcdc43bc6304a9ecad3acba7ff8576598bf5b056bdfceba6234a5d6cfa64d3",
+    "A_price.parquet": "27732e86b3ffa01bc8347da2bcbd151aabdd8c1112fd6c3c25a5009960fb5cda",
+    "B_load.parquet": "d682408c1ddadbcdcd716e493d2e930a5d65af7f6ed1c131993c16f3d611867d",
+    "B_wind.parquet": "dc901689298b1c8fceaf03409338020e9c18ed21a0e9c4d682ba980b3be025f4",
+    "B_solar.parquet": "831d43bea12c18f048f29a22c1901e0c8b864b1e8eb74a8f739f8b0962f2a62a",
+    "B_price.parquet": "b0f34e0b871258406c3324f9d46efa4ea3c950741bcc8f69bb84dc55b7260fc5",
+    "C_load.parquet": "e73dcc43cccfc81d890a51c7559d9d3e9fd409c16d851fdc7a116809b5085dd4",
+    "C_wind.parquet": "962b915bc295c933b26bdc4565ac2811d6e2112cdcd775b64ea08e257abe019f",
+    "C_solar.parquet": "863501c55a1d419b29f00ee293f4c3a7e9621f30125069054da917a3a2b7f96e",
+    "C_price.parquet": "175186a4b7d440963a73221684140e019b92c15ce800b2d4eb065eed590116a4",
+    "hourly.parquet": "60a29c83031593ac5f13d3cb4b2e4faa2651718c2450f7befb5304f4c263ae2d",
+    "price_quarters.parquet": "a01d2b3bfcf72f9ae0b6601581fae6b3437d2a9fcbe6e9d86ffbc2c7bfc811c1",
+    "oof.parquet": "44ed5d20d8708b503547c741be904ae261be15f704a6dcc649a664f77f123311",
+    "ERA5.parquet": "f5b2ba6bbb6e93e8c6a0f962142848baad9ac57463e4eee8eade9dd60f88b5ce",
+    "GFS_day1.parquet": "50461e39bdea8c55e753669c206336e3a97644f825efbce8a9bde70e17d3114e"
+  },
+  "standalone": {
+    "A_load": {
+      "id": "A_load_xgb_base",
+      "clip": false,
+      "config": "base",
+      "hash": "6f1714888fa5117ff70a812d0f35965acfa596cbb50c4e5861f7b6f6ad508baa",
+      "train_end": "2023-12-30 22:00:00+00:00",
+      "validation_mae": 1613.5007630172759
+    },
+    "A_solar": {
+      "id": "A_solar_lgb_base",
+      "clip": true,
+      "config": "base",
+      "hash": "17e6e5ea1fc3f3b10e8ae64ed98b3454e9908f0f7f1f5b2455a31d2725e0346b",
+      "train_end": "2023-12-30 22:00:00+00:00",
+      "validation_mae": 1745.1136155789097
+    },
+    "A_wind": {
+      "id": "A_wind_lgb_small_base",
+      "clip": false,
+      "config": "base",
+      "hash": "c4bc3902e6b476529f3f3a37b9887ddea572dd573889f40435c367210d5a8b51",
+      "train_end": "2023-12-30 22:00:00+00:00",
+      "validation_mae": 7691.208905023148
+    },
+    "B_load": {
+      "id": "B_load_xgb_all",
+      "clip": false,
+      "config": "all",
+      "hash": "3a46be12a8694f26c97b11de00abc537ba96b004ea7d37e5d8d20b0a0088fdaa",
+      "train_end": "2023-12-30 22:00:00+00:00",
+      "validation_mae": 1488.3117674180328
+    },
+    "B_solar": {
+      "id": "B_solar_xgb_all",
+      "clip": true,
+      "config": "all",
+      "hash": "82899c78918852c932edd6dd0a754a4d6f84c0c3538a89ff3d3f55cf98551d1f",
+      "train_end": "2023-12-30 22:00:00+00:00",
+      "validation_mae": 1282.8576801764916
+    },
+    "B_wind": {
+      "id": "B_wind_lgb_all",
+      "clip": false,
+      "config": "all",
+      "hash": "f08d5e67cf6db7b05be1629cf05cbb47c683daeb98294b74deb1611e5330b0ab",
+      "train_end": "2023-12-30 22:00:00+00:00",
+      "validation_mae": 1887.6085364014114
+    },
+    "C_load": {
+      "id": "C_load_lgb_small_all",
+      "clip": false,
+      "config": "all",
+      "hash": "b48ff704195e1469677a573701f8be5de7d98d089ab4bd156d1fc095806a2bb1",
+      "train_end": "2024-09-29 21:00:00+00:00",
+      "validation_mae": 2452.3151489417005
+    },
+    "C_solar": {
+      "id": "C_solar_lgb_all",
+      "clip": true,
+      "config": "all",
+      "hash": "dbfd6cfd2d6c805bd34ad709c6baa99c416c34444af0bf7f6fae6af1cfe3a885",
+      "train_end": "2024-09-29 21:00:00+00:00",
+      "validation_mae": 1222.677973954163
+    },
+    "C_wind": {
+      "id": "C_wind_lgb_small_all",
+      "clip": false,
+      "config": "all",
+      "hash": "c231427accc01f690cd27dc5cfb5982073a84fb9b0236aebd274f378d95a4743",
+      "train_end": "2024-09-29 21:00:00+00:00",
+      "validation_mae": 4701.92538489579
+    }
+  },
+  "price_models": {
+    "P03_36m": "c8bd311804b303f3419f05279efe21c021ce440dd630ba3e65b98c6398cef12d",
+    "P03_lgb": "5b0e6e50e5058f46f7d464a5e4728708af9a525659adff8a7a2bb34f5c632d41",
+    "P09_lgb": "d27148b029dcbc8ac5b964452ba97b37712c4ec70047f855f112e00816ec805e",
+    "negative_P03_lgb": "b46a6d2934fbaf1067bfeeeb46f905f6db24935433ebbd852f12b54c563ef0ea",
+    "p95_P03_logistic": "0377f57bb13dc223a6a3b9b5b820d885bf2b17cf3af72e57f4340cbd041cae93",
+    "p99_P03_logistic": "2751b34e8bbd0e9faf292d7dc0f627880ddb0d035adb273c0917b5a1d9711b0a",
+    "q5_P09": "5c546ce85b5cc09f5ad701782760a8582fc9d951a6d09358e365fcb9f933861e",
+    "q10_P09": "52ef65f333a7b21b5dcfa61944d00b7828e5d2a2209eb6c8720ade1ce6807185",
+    "q25_P09": "3ddd24226063e9042d84b34a202326e9658875179ed9d15e616fc8896a695e9f",
+    "q50_P09": "b3c6650da0b5b0b8b138da90c9f416247149dffd5fff48c77b4cd152853b2eac",
+    "q75_P09": "dcbd4a3053ba175aae8c49937bd524682978cca020c334d723345670c5aebe41",
+    "q90_P09": "ec4c3ea25ffebb4004e93819f1d8c412dd66eac3bdc2b2ee988f011bc3070b40",
+    "q95_P09": "1f121ecbb5ada22c6d6821b52eb690070452a7694f5ca74719cb540b5c57b594"
+  },
+  "forecast": "Use all frozen v2 binaries and Phase 2 standalone binaries unchanged. A assumed history, B oracle, C capped GFS proxy. Price uses A only. Rebuild history with origin 11 Berlin D-1, end+3h, complete local dates, no imputation. Abort on grid mismatch. Operator comparisons pair nonmissing observations.",
+  "upstream": "Per target fixed A base lgb 31 leaves, 100 rounds, learning rate .08, max_bin 63, seed 1729. Refit through Dec 30 2024 with prior exclusions. Floor generation at zero and reject nonpositive load. Same P09 daily summaries and ramps.",
+  "metrics": "All v2 settings and signed calibration offsets, sorted then nested. Fundamental skill against weekly, price against eligible day. Absolute error p50/90/95/99/max. Ramps above or equal training p90 absolute change. Regime boundaries in v2. Native hidden high above 355 EUR/MWh. Episode is contiguous positive UTC hours.",
+  "bootstrap": "Paired circular 1500 draws, seed 1729, blocks 168/336 hours. Price MAE champion vs day1, weekly, P03 and P09 expanding, P03 vs P09. Interval score before minus after calibration. Exploratory only.",
+  "negative_frequency": 0.01831962218159659,
+  "alert": "Costs FP 1, FN 2 primary, sensitivity 1 and 4. Correct decisions zero. Fixed threshold for model and fit-period frequency. Oracle alerts exactly on negative hours.",
+  "fn_costs": [
+    1,
+    2,
+    4
+  ],
+  "energy_mwh": 6,
+  "max_mw": 1,
+  "fees_per_mwh": [
+    0,
+    2,
+    5
+  ],
+  "risk": 0.25,
+  "fixed_hour_scores": [
+    103.26027416038382,
+    96.22635366689514,
+    92.5954694996573,
+    89.82286497601096,
+    90.88527073337902,
+    98.13239890335848,
+    117.61334475668265,
+    134.69596984235778,
+    138.66800548320768,
+    127.50840986977381,
+    115.42061000685402,
+    108.25080877313228,
+    100.44313228238519,
+    93.89211788896505,
+    93.15300891021246,
+    99.71682659355723,
+    109.98045236463332,
+    130.5929540781357,
+    145.80697738176835,
+    154.43714187799864,
+    144.92023989033584,
+    131.12974640164495,
+    123.51587388622345,
+    108.83684715558601
+  ],
+  "scheduling": "6 MWh per Berlin day at 0-1 MW. Uniform or six cheapest elapsed hours with UTC-stable ties by training mean local hour, day1, champion, champion plus 0.25 times calibrated 80% marginal width, or isolated hindsight. Flat fees on every MWh. Positive difference means costlier than fixed. Risk statistic is mean daily cost plus 0.25 times population daily cost SD. Marginals are not joint scenarios. No trading.",
+  "locked": "Full local 2025. Fixed v2 first. No selection or recalibration. Native quarters from October as mismatch only."
+}

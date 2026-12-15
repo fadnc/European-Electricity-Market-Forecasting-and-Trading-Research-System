@@ -1,0 +1,22 @@
+[project]
+name = "energy-ml"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+ "numpy", "pandas", "polars", "duckdb", "pyarrow", "requests", "httpx",
+ "scikit-learn", "lightgbm", "xgboost", "statsmodels", "matplotlib",
+ "plotly", "mlflow", "pydantic", "pandera", "pytest", "jupyter",
+ "python-dotenv", "tzdata", "psutil", "fastapi", "uvicorn", "streamlit>=1.50",
+ "langgraph>=1,<2", "ruff"
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[dependency-groups]
+app = ["fastapi", "uvicorn", "streamlit", "plotly", "pandas", "pyarrow", "numpy", "tzdata", "requests", "httpx", "langgraph", "scikit-learn", "pytest", "ruff", "python-dotenv"]

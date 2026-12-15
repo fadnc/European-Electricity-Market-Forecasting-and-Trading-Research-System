@@ -1,0 +1,14 @@
+{
+  "reports/data_audit/01_source_feasibility.md": "9e2cee5ddbb5b8e7ab32e497ac4c83302d099d95086a11ecd10b6e2470026e47",
+  "reports/experiments/01_eda_report.md": "a598b9902849e01a6d87ef2eca70e7c76e7dac64757be22de380e08df649fdae",
+  "reports/experiments/05_price_forecasting_results.md": "ae3e2e84faa91ecda7d5197be599e9adba3340c0b45c82dddfa48f2e2b60656b",
+  "reports/experiments/06_market_regime_results.md": "3a7f6d15b07844d76efe1d7c79b229b61db31f94230e619aecc0cd0fb852757d",
+  "reports/experiments/07_price_classification_results.md": "c3a28abff4a0281377fe709682f0b01e4d5e7d226340649d3ed582b7f4550e8c",
+  "reports/experiments/08_probabilistic_forecasting_results.md": "bbcb22a638767db5dc0b6447710c560172aa3f1bbdf74287411c0422df21372f",
+  "reports/experiments/09_fundamental_error_propagation.md": "c609f5c128b1cf9061b115a3c8b79f133be7fce264d953441d3e798fc797777d",
+  "reports/experiments/10_final_fundamental_results.md": "6a35800bdd7da29e37539f6bcebcee60bbab916cf3c42a3abffcf8d7e4eb47ed",
+  "reports/experiments/11_final_price_results.md": "b433fd4fe404a60254fcb7f0a3fe6d5b6308aaf05bee087521d036e06d23e7c0",
+  "reports/experiments/12_final_probabilistic_results.md": "370fd85fc18bd46928ec302ad159fd3eef966672369757b06971d8add0dbe378",
+  "reports/experiments/13_market_resolution_transition.md": "2c290ea0529f7cdf3d53f603c64791e002accded68467b98c0cefe2e1db6f774",
+  "reports/experiments/14_decision_utility_results.md": "9918e1de0e495edb0f378435bd3840fc945cd31e38bc8cdcd40a8d6f25e5e2ad"
+}

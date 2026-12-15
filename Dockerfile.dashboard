@@ -1,0 +1,13 @@
+FROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim
+WORKDIR /work
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --only-group app --no-install-project --no-cache && useradd -m researcher && mkdir -p data/gold/v1 artifacts/phase2
+ENV PYTHONPATH=/work/src PATH="/work/.venv/bin:$PATH" OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
+COPY configs configs
+COPY reports reports
+COPY src src
+COPY dashboard dashboard
+COPY .streamlit .streamlit
+RUN mkdir -p reports/experiments/figures
+USER researcher
+CMD ["streamlit","run","dashboard/app.py","--server.address=0.0.0.0","--server.headless=true"]

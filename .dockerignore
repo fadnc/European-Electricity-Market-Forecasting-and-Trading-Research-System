@@ -1,0 +1,12 @@
+*
+!pyproject.toml
+!uv.lock
+!src/
+!configs/
+!reports/
+!dashboard/
+**/__pycache__
+**/*.pyc
+!.streamlit/
+reports/**/*.png
+reports/data_audit/acquisition.jsonl

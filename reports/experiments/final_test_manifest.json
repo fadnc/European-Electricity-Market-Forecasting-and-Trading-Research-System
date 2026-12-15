@@ -1,0 +1,50 @@
+{
+  "start": "2026-12-14T21:31:11.246319+00:00",
+  "completed": "2026-12-14T21:31:23.861816+00:00",
+  "protocol": "55d57a812a81cc557f410d000e9d493b3578101a451050c8c624d206939fd4a0",
+  "addendum": "21cac1314035e9ebf178601fbfe7c8adfafb42429bc5f8de52b7e5983f8af146",
+  "upstream": {
+    "load": {
+      "hash": "3d374a345d37531866843a86c4af669881e9a7681c1b484c311690fdf073a5b3",
+      "train_end": "2024-12-30 22:00:00+00:00",
+      "rows": 52224,
+      "model": "A_lgb_base_fixed"
+    },
+    "wind": {
+      "hash": "a7d4bc6e8a8f3b9358048636c46f28a116a40a07b6b01fbdc87ecd0adf1bf87b",
+      "train_end": "2024-12-30 22:00:00+00:00",
+      "rows": 52224,
+      "model": "A_lgb_base_fixed"
+    },
+    "solar": {
+      "hash": "662aa89b4aa2262c1261c709e771fee0a07307ab954a9d527cdfa24075cad55a",
+      "train_end": "2024-12-30 22:00:00+00:00",
+      "rows": 52224,
+      "model": "A_lgb_base_fixed"
+    }
+  },
+  "rows": 8760,
+  "origins": 365,
+  "hours_per_day": {
+    "24": 363,
+    "23": 1,
+    "25": 1
+  },
+  "missing": {
+    "load": 0,
+    "wind": 0,
+    "solar": 0,
+    "price": 0,
+    "penetration": 0,
+    "residual": 0,
+    "load_da": 0,
+    "wind_da": 0,
+    "solar_da": 0
+  },
+  "files": {
+    "decisions.parquet": "502a792fc3175c0936177ca00af896ced66cafc02820d3991130fc361d0ec079",
+    "inputs.parquet": "6fdbb819b2fe0bd0f539b50cf5897a90a248e958921bd26537f401ca8c80525f",
+    "outcomes.parquet": "ccb367443e9c2f78ffa76413b2e11d699836a2beb135b2be7ca819b98cb09687",
+    "predictions.parquet": "2b190c5f76472cc511cf9602da3d5f8c1411457e4a9f8b719a80a448646424b4"
+  }
+}
