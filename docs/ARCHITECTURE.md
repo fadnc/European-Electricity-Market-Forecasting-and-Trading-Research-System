@@ -76,8 +76,8 @@ flowchart LR
   R -. Missing or insufficient evidence .-> F
 ```
 
-The assistant invokes one of 17 typed tools and repeats deterministic lookup to verify numerical claims and chart values. Rules run offline by default. Optional Groq or Ollama routing selects an allowlisted tool for unmatched questions. Tools cannot open user-specified paths, issue SQL or execute commands. [Agent reference](docs/AGENT.md)
+The assistant invokes one of 17 typed tools and repeats deterministic lookup to verify numerical claims and chart values. Rules run offline by default. Optional Groq or Ollama routing selects an allowlisted tool for unmatched questions. Tools cannot open user-specified paths, issue SQL or execute commands. [Agent reference](AGENT.md)
 
-Compose runs the two interfaces separately on loopback. Both read the same mounted replay files. Demo works without mounts containing data. The API exposes liveness and readiness, Streamlit exposes its health endpoint, and CI exercises locked dependencies, tests, secret checks and image builds. [Deployment](docs/DEPLOYMENT.md)
+Compose runs the two interfaces separately on loopback. Both read the same mounted replay files. Demo works without mounts containing data. The API exposes liveness and readiness, Streamlit exposes its health endpoint, and CI exercises locked dependencies, tests, secret checks and image builds. [Deployment](DEPLOYMENT.md)
 
 CPU-first fits suit hourly tabular workloads. Trees handle nonlinear interactions and calendar effects. Parquet provides typed columnar storage and DuckDB supports audit queries without a separate server. FastAPI and Streamlit reuse the same Python services. LangGraph makes supported and failing paths traceable. Historical replay is appropriate until publication vintages and a prospective validation sample exist.

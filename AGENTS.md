@@ -2,7 +2,7 @@
 
 Phase 4 has consumed the 2025 holdout. Preserve both protocol versions, the receipt and original outputs. Use a new prospective period for future confirmation. Keep hypothetical utility distinct from execution. Archive any corrected analyses separately with an explicit change record.
 
-See [PROJECT_DRAFT.md](PROJECT_DRAFT.md) for the research plan and repository layout.
+See [the research workflow](docs/FLOW.md) and [architecture](docs/ARCHITECTURE.md) for the research plan and repository layout.
 
 - Treat research questions as hypotheses. Report null results, exclusions and coverage. Never fill gaps with invented market data.
 - Store original public responses with request, hash and retrieval time. Refuse changed payloads under an existing key. Keep secrets, environments, raw data and large outputs out of Git.

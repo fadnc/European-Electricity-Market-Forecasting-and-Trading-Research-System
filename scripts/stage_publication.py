@@ -14,16 +14,8 @@ from urllib.parse import unquote
 
 ROOT_FILES = {
     "README.md",
-    "ARCHITECTURE.md",
-    "FLOW.md",
-    "STATISTICS.md",
     "LICENSE",
-    "CHANGELOG.md",
-    "DATA_SOURCES.md",
-    "THIRD_PARTY_NOTICES.md",
-    "ERRATA.md",
     "AGENTS.md",
-    "PROJECT_DRAFT.md",
     "pyproject.toml",
     "uv.lock",
     ".env.example",
@@ -46,6 +38,7 @@ PUBLIC_SECTIONS = {
     "docs",
 }
 LOCAL_FILES = {
+    "docs/PROJECT_DRAFT.md",
     "reports/final_research_report.md",
     "reports/data_audit/acquisition.jsonl",
 }

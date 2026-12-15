@@ -1,6 +1,6 @@
 # Third-party notices
 
-The approved [MIT license](LICENSE) covers original EnergyQuant software and associated original documentation. Third-party source material and provider data remain subject to their own terms. The dependency names and pinned versions are recorded in [uv.lock](uv.lock). Consult each dependency's distribution for its license and required notices.
+The approved [MIT license](../LICENSE) covers original EnergyQuant software and associated original documentation. Third-party source material and provider data remain subject to their own terms. The dependency names and pinned versions are recorded in [uv.lock](../uv.lock). Consult each dependency's distribution for its license and required notices.
 
 |Material|Proposed release treatment|
 |---|---|

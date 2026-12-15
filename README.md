@@ -6,7 +6,7 @@
 - **90.40% coverage** for the nominal 90% price interval, falling to **58.68%** on negative-price hours.
 - **118 independently reproduced numerical checks**. The matched cascade confidence interval spans zero. Consistent improvement from predicted fundamentals remains unsupported.
 
-[Architecture](ARCHITECTURE.md) · [Execution flow](FLOW.md) · [Statistics](STATISTICS.md) · [Final research report](reports/research/final_research_report.md) · [Independent audit](reports/audit/FINAL_AUDIT.md)
+[Setup and reproduction](docs/SETUP.md) · [Architecture](docs/ARCHITECTURE.md) · [Execution flow](docs/FLOW.md) · [Statistics](docs/STATISTICS.md) · [Final research report](reports/research/final_research_report.md) · [Independent audit](reports/audit/FINAL_AUDIT.md)
 
 ![EnergyQuant market overview in synthetic demonstration mode](docs/images/demo.png)
 
@@ -50,6 +50,6 @@ flowchart LR
 |Interface|Eight Streamlit and Plotly views, FastAPI endpoints and 17 deterministic research tools.|
 |Repository|Implementation in `src/`, tests in `tests/`, study evidence in `reports/`, analysis in `notebooks/` and reproducibility commands in `scripts/`.|
 
-Use the [three-minute walkthrough](docs/DEMO_SCRIPT.md) or read the [case study](docs/PROJECT_CASE_STUDY.md). The archive cannot establish auction-time publication vintages. The 2025 holdout has been consumed. Schedule results use hypothetical historical settlement and do not measure commercial returns.
+Use the [three-minute walkthrough](docs/DEMO_SCRIPT.md), read the [case study](docs/PROJECT_CASE_STUDY.md), or practise with the [interview guide](docs/interview.md) and [20 interview questions](docs/interview_questions.md). The archive cannot establish auction-time publication vintages. The 2025 holdout has been consumed. Schedule results use hypothetical historical settlement and do not measure commercial returns.
 
-Original software is [MIT licensed](LICENSE). Data credit and source-specific conditions are in [Data sources](DATA_SOURCES.md) and [Third-party notices](THIRD_PARTY_NOTICES.md). See the [reference errata](ERRATA.md) and [publication inventory policy](docs/PUBLICATION.md).
+Original software is [MIT licensed](LICENSE). Data credit and source-specific conditions are in [Data sources](docs/DATA_SOURCES.md) and [Third-party notices](docs/THIRD_PARTY_NOTICES.md). See the [reference errata](docs/ERRATA.md) and [publication inventory policy](docs/PUBLICATION.md).

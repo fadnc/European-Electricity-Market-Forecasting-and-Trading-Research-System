@@ -1,5 +1,7 @@
 # Reproducing the application
 
+For a fresh installation and the order of the research runs, start with [the setup guide](SETUP.md).
+
 Use Python 3.12 and uv.lock. Run commands at repository root. For a clean demo use the app dependency group and set PYTHONPATH to src. For the full study use a separate environment with uv sync --locked and restore the original private workspace archives. Keep CPU thread counts bounded.
 
 ```powershell

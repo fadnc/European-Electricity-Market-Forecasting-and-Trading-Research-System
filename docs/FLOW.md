@@ -11,7 +11,7 @@
 |15–17|Select on development data, hash the protocol and configuration, run frozen inference once, score and independently verify paired comparisons.|scripts/freeze_price.py, evaluation.lock, evaluation.predict_locked, evaluation.locked_scores, scripts/verify_study.py|
 |18–20|Dispatch schedules using forecasts, settle against realized prices, bind model metadata and expose outputs in replay.|backtesting.utility, api.registry, api.service|
 
-Use the [historical reproduction commands](docs/RESEARCH_GUIDE.md) in a separate environment with matching acquisition receipts. Current research files contain a consumed holdout.
+Use the [historical reproduction commands](RESEARCH_GUIDE.md) in a separate environment with matching acquisition receipts. Current research files contain a consumed holdout.
 
 ## Forecast clock
 
@@ -33,7 +33,7 @@ fit eligible dates through 2022 ─ purge ─ predict 2023
 fit eligible dates through 2023 ─ purge ─ predict 2024
 ```
 
-The first fit requires feature warm-up and 2023 skips boundary hours. Join upstream predictions by elapsed delivery and align origins. Derive residual load, penetration and daily summaries from predictions. This lets the downstream model see upstream forecast errors during fitting. The frozen cascade then uses fixed historical-only refits with eligible labels through 30 December 2024. See the [forecast design](reports/experiments/05_price_forecasting_results.md).
+The first fit requires feature warm-up and 2023 skips boundary hours. Join upstream predictions by elapsed delivery and align origins. Derive residual load, penetration and daily summaries from predictions. This lets the downstream model see upstream forecast errors during fitting. The frozen cascade then uses fixed historical-only refits with eligible labels through 30 December 2024. See the [forecast design](../reports/experiments/05_price_forecasting_results.md).
 
 ## Application and agent requests
 
@@ -64,4 +64,4 @@ sequenceDiagram
 
 Select a Berlin date and set daily MWh, maximum MW, fees and width penalty. Reject requirements above the available elapsed hours times the cap. Rank forecast costs and assign energy to cheapest hours first. Settle completed schedules against observed prices, then compute uniform, fixed-clock, persistence and hindsight comparisons. The interactive scenario uses hypothetical historical settlement.
 
-Run `docker compose up --build --wait` from a clean checkout. Check `http://127.0.0.1:8000/ready` and open `http://127.0.0.1:8501`. Set ENERGY_MODE=replay only when verified data/gold/v3 files are available. Demo uses local synthetic curves and separately displays measured research summaries. For the locked Python 3.12 install, see [Quick start](README.md#quick-start).
+Run `docker compose up --build --wait` from a clean checkout. Check `http://127.0.0.1:8000/ready` and open `http://127.0.0.1:8501`. Set ENERGY_MODE=replay only when verified data/gold/v3 files are available. Demo uses local synthetic curves and separately displays measured research summaries. For the locked Python 3.12 install, see [Quick start](../README.md#quick-start).
